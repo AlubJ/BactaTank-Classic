@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20EmitItem",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20EmitItem",
+  "parent":{
+    "name":"Objects",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Exporter/Objects.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

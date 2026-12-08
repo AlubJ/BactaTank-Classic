@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXTextureGetMipWidth",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXTextureGetMipWidth",
+  "parent":{
+    "name":"Texture",
+    "path":"folders/Vendors/GX/Texture.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

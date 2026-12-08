@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppMeshInspector",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppMeshInspector",
+  "parent":{
+    "name":"Inspectors",
+    "path":"folders/App/UI/Window/Inspectors.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

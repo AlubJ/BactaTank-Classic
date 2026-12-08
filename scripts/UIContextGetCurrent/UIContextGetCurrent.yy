@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIContextGetCurrent",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIContextGetCurrent",
+  "parent":{
+    "name":"Context",
+    "path":"folders/Lib/UI/Context.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

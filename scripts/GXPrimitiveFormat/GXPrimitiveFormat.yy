@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXPrimitiveFormat",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXPrimitiveFormat",
+  "parent":{
+    "name":"Primitives",
+    "path":"folders/Vendors/GX/Primitives.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

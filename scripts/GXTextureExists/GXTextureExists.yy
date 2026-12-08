@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXTextureExists",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXTextureExists",
+  "parent":{
+    "name":"Texture",
+    "path":"folders/Vendors/GX/Texture.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

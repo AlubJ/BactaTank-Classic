@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__AppGetLibraries",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__AppGetLibraries",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/App/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

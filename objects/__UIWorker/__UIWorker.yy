@@ -13,7 +13,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"(System)",
-    "path":"folders/Vendors/UI/(System).yy",
+    "path":"folders/Lib/UI/(System).yy",
   },
   "parentObjectId":null,
   "persistent":true,

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIWindowSetOpen",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIWindowSetOpen",
+  "parent":{
+    "name":"Window",
+    "path":"folders/Lib/UI/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

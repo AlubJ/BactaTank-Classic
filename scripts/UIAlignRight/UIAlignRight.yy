@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIAlignRight",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIAlignRight",
+  "parent":{
+    "name":"Misc",
+    "path":"folders/Lib/UI/Widgets/Misc.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

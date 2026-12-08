@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"TextureToolsLoadRaw",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"TextureToolsLoadRaw",
+  "parent":{
+    "name":"TextureTools",
+    "path":"folders/Vendors/TextureTools.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

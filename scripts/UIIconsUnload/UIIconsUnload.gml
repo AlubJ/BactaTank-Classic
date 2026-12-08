@@ -13,5 +13,7 @@ function UIIconsUnload()
             var _iconName = array_pop(_iconNames);
             sprite_delete(__icons[$ _iconName]);
         }
+        
+        __icons = {  };
     }
 }

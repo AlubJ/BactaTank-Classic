@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"Icons",
-    "path":"folders/Vendors/UI/Icons.yy",
+    "path":"folders/Lib/UI/Icons.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

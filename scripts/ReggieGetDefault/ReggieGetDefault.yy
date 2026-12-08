@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ReggieGetDefault",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ReggieGetDefault",
+  "parent":{
+    "name":"Reggie",
+    "path":"folders/Vendors/Reggie.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaMeshEncodingMaterials",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaMeshEncodingMaterials",
+  "parent":{
+    "name":"Exporter",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Exporter.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

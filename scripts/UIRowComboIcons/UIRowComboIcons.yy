@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIRowComboIcons",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIRowComboIcons",
+  "parent":{
+    "name":"Row",
+    "path":"folders/Lib/UI/Widgets/Row.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

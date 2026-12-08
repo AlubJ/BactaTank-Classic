@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UITreeGroupBegin",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UITreeGroupBegin",
+  "parent":{
+    "name":"Tree",
+    "path":"folders/Lib/UI/Widgets/Tree.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

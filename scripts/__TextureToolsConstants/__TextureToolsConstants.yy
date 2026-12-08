@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__TextureToolsConstants",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__TextureToolsConstants",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Vendors/TextureTools/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

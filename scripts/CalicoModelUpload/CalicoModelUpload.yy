@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoModelUpload",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoModelUpload",
+  "parent":{
+    "name":"Mesh",
+    "path":"folders/Lib/Calico/Mesh.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

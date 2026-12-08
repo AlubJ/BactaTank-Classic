@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CalicoPreviewSphereCreate",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CalicoPreviewSphereCreate",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Lib/Calico/(System)/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

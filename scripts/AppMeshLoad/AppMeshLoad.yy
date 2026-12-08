@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppMeshLoad",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppMeshLoad",
+  "parent":{
+    "name":"Resources",
+    "path":"folders/App/Files/Resources.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

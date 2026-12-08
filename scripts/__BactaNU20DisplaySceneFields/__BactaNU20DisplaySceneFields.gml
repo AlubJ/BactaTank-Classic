@@ -1,0 +1,40 @@
+// Feather disable all
+
+function __BactaNU20DisplaySceneFields()
+{
+    return [
+        { name: "name",               offset: 0x00, type: "ptr" },
+        { name: "itemCount",          offset: 0x04, type: buffer_s32 },
+        { name: "items",              offset: 0x08, type: "ptr" },
+        { name: "fadeRanges",         offset: 0x0C, type: "ptr" },
+        { name: "clipObjectCount",    offset: 0x10, type: buffer_s32 },
+        { name: "clipObjects",        offset: 0x14, type: "ptr" },
+        { name: "clipCounts",         offset: 0x18, type: "ptr" },
+        { name: "clipRuntime",        offset: 0x1C, type: "ptr" },
+        { name: "runtime20",          offset: 0x20, type: "ptr" },
+        { name: "runtime24",          offset: 0x24, type: "ptr" },
+        { name: "lodRanges",          offset: 0x28, type: "ptr" },
+        { name: "farClipRanges",      offset: 0x2C, type: "ptr" },
+        { name: "clipUsed0",          offset: 0x30, type: "ptr" },
+        { name: "clipUsed1",          offset: 0x34, type: "ptr" },
+        { name: "unknown40",          offset: 0x40, type: "ptr" },
+        { name: "clipBounds",         offset: 0x44, type: "ptr" },
+        { name: "visibilityFlags",    offset: 0x48, type: "ptr" },
+        { name: "materialCount",      offset: 0x4C, type: buffer_s32 },
+        { name: "materials",          offset: 0x50, type: "ptr" },
+        { name: "displayLists",       offset: 0x54, type: "ptr" },
+        { name: "materialUsed0",      offset: 0x58, type: "ptr" },
+        { name: "materialUsed1",      offset: 0x5C, type: "ptr" },
+        { name: "sortPriorityCount",  offset: 0x60, type: buffer_s32 },
+        { name: "sortPriorities",     offset: 0x64, type: "ptr" },
+        { name: "specialCount",       offset: 0x6C, type: buffer_s32 },
+        { name: "specials",           offset: 0x70, type: "ptr" },
+        { name: "flags",              offset: 0x74, type: buffer_u16 },
+        { name: "scene",              offset: 0x78, type: "ptr" },
+        { name: "platformScratch",    offset: 0x7C, type: "ptr" },
+        { name: "localRenderState",   offset: 0x80, type: "ptr" },
+        { name: "clipObjectCount2",   offset: 0x84, type: buffer_s32 },
+        { name: "portalOverrides",    offset: 0x88, type: "ptr" },
+        { name: "materialAnimations", offset: 0x8C, type: "ptr" },
+    ];
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__GXDefinesToString",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__GXDefinesToString",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Vendors/GX/(System)/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

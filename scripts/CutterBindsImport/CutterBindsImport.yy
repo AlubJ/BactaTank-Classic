@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CutterBindsImport",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CutterBindsImport",
+  "parent":{
+    "name":"Bind",
+    "path":"folders/Vendors/Cutter/Bind.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

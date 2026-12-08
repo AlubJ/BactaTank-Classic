@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppSelectionGetType",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppSelectionGetType",
+  "parent":{
+    "name":"Selection",
+    "path":"folders/App/Editing/Selection.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

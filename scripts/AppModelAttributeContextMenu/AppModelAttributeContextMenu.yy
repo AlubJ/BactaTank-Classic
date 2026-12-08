@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppModelAttributeContextMenu",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppModelAttributeContextMenu",
+  "parent":{
+    "name":"Menus",
+    "path":"folders/App/UI/Menus.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

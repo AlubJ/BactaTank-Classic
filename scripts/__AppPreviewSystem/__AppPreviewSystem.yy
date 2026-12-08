@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__AppPreviewSystem",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__AppPreviewSystem",
+  "parent":{
+    "name":"Previewing",
+    "path":"folders/App/(System)/Previewing.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

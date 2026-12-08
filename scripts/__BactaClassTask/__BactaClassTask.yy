@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaClassTask",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaClassTask",
+  "parent":{
+    "name":"(Core)",
+    "path":"folders/Lib/BactaTank/Tasks/(Core).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

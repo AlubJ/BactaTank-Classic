@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIRowEnd",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIRowEnd",
+  "parent":{
+    "name":"Widget",
+    "path":"folders/Lib/UI/(System)/Widget.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

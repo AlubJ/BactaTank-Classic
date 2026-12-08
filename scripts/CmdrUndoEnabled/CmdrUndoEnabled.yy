@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CmdrUndoEnabled",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CmdrUndoEnabled",
+  "parent":{
+    "name":"State",
+    "path":"folders/Vendors/Cmdr/State.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

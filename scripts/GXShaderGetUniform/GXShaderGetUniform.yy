@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXShaderGetUniform",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXShaderGetUniform",
+  "parent":{
+    "name":"Shader",
+    "path":"folders/Vendors/GX/Shader.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

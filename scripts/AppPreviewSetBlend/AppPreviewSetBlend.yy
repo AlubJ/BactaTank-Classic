@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppPreviewSetBlend",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppPreviewSetBlend",
+  "parent":{
+    "name":"Preview",
+    "path":"folders/App/Preview.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

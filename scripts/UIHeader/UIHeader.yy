@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"UIHeader",
   "parent":{
-    "name":"Text",
-    "path":"folders/Vendors/UI/Widgets/Generic/Text.yy",
+    "name":"Widgets",
+    "path":"folders/Lib/UI/Widgets.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

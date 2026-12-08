@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXSamplerGetBorderColor",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXSamplerGetBorderColor",
+  "parent":{
+    "name":"Sampler",
+    "path":"folders/Vendors/GX/Sampler.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

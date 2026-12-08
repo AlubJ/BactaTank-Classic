@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXTextureCreateFromDDS",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXTextureCreateFromDDS",
+  "parent":{
+    "name":"Texture",
+    "path":"folders/Vendors/GX/Texture.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

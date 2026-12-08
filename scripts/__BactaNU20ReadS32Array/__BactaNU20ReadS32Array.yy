@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20ReadS32Array",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20ReadS32Array",
+  "parent":{
+    "name":"Read",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Core/Read.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"TextureToolsGetHeight",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"TextureToolsGetHeight",
+  "parent":{
+    "name":"TextureTools",
+    "path":"folders/Vendors/TextureTools.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

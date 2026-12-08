@@ -1,7 +1,7 @@
 // Feather disable all
 
 ///
-/// Search a directory and return back an array of directories
+/// Search a directory and return back an array of files and directories
 ///
 /// @param {String} directory The directory to search
 /// @param {String} mask The mask to search for
@@ -18,6 +18,11 @@ function StashFindFiles(_directory, _mask, _attributes, _depth = infinity)
         if (!directory_exists(_directory))
         {
             __StashError($"Directory `{_directory}` does not exist");
+        }
+        
+        if (is_string(_mask))
+        {
+            _mask = [_mask];
         }
         
         __StashScanDirectory(_directory, _mask, _attributes, _files, 0, _depth);
@@ -40,32 +45,46 @@ function __StashScanDirectory(_directory, _mask, _attributes, _files, _currentDe
     
     var _subDirectories = [  ];
     
-    var _file = file_find_first(_directory + _mask, _attributes);
-    
-    while (_file != "")
+    var _i = 0;
+    repeat (array_length(_mask))
     {
-        if (_file != "." && _file != "..")
-        {
-            var _fullPath = _directory + _file;
-            
-            if (directory_exists(_fullPath))
-            {
-                array_push(_subDirectories, _fullPath);
-                if (_attributes & fa_directory)
-                {
-                    array_push(_files, _fullPath + "/");
-                }
-            }
-            else
-            {
-                if (_attributes != fa_directory)
-                {
-                    array_push(_files, _fullPath);
-                }
-            }
-        }
+        var _file = file_find_first(_directory + _mask[_i], _attributes);
         
-        var _file = file_find_next();
+        while (_file != "")
+        {
+            if (_file != "." && _file != "..")
+            {
+                var _fullPath = _directory + _file;
+                
+                if (directory_exists(_fullPath))
+                {
+                    if (array_contains(_subDirectories, _fullPath) == false)
+                    {
+                        array_push(_subDirectories, _fullPath);
+                    }
+                    
+                    if (_attributes & fa_directory)
+                    {
+                        if (array_contains(_files, _fullPath + "/") == false)
+                        {
+                            array_push(_files, _fullPath + "/");
+                        }
+                    }
+                }
+                else
+                {
+                    if (_attributes != fa_directory)
+                    {
+                        if (array_contains(_files, _fullPath) == false)
+                        {
+                            array_push(_files, _fullPath);
+                        }
+                    }
+                }
+            }
+            
+            _file = file_find_next();
+        }
     }
     
     file_find_close();
@@ -74,5 +93,6 @@ function __StashScanDirectory(_directory, _mask, _attributes, _files, _currentDe
     repeat (array_length(_subDirectories))
     {
         __StashScanDirectory(_subDirectories[_i], _mask, _attributes, _files, _currentDepth + 1, _maxDepth);
+        _i++;
     }
 }

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaMeshLegacyReadV05",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaMeshLegacyReadV05",
+  "parent":{
+    "name":"Legacy",
+    "path":"folders/Lib/BactaTank/Model/Resources/Mesh/Legacy.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

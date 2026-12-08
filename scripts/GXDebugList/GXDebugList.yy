@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXDebugList",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXDebugList",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Vendors/GX/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

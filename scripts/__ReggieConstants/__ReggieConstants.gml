@@ -1,7 +1,7 @@
 // Feather disable all
 
 #macro REGGIE_VERSION "1.0.0"
-#macro REGGIE_DATE "2026-05-24"
+#macro REGGIE_DATE "2026-11-07"
 
 #macro REGGIE_RUNNING_FROM_IDE (GM_build_type == "run")
 

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppHistoryLabel",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppHistoryLabel",
+  "parent":{
+    "name":"Editing",
+    "path":"folders/App/Editing.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

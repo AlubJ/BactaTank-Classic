@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaProjectCreateDefault",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaProjectCreateDefault",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Lib/BactaTank/(System)/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

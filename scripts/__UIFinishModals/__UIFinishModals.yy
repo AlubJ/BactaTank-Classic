@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIFinishModals",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIFinishModals",
+  "parent":{
+    "name":"Modal",
+    "path":"folders/Lib/UI/(System)/Modal.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

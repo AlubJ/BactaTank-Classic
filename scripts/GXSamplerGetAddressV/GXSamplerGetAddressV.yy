@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXSamplerGetAddressV",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXSamplerGetAddressV",
+  "parent":{
+    "name":"Sampler",
+    "path":"folders/Vendors/GX/Sampler.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

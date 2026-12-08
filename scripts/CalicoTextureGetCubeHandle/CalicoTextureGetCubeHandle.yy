@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoTextureGetCubeHandle",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoTextureGetCubeHandle",
+  "parent":{
+    "name":"Texture",
+    "path":"folders/Lib/Calico/Texture.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

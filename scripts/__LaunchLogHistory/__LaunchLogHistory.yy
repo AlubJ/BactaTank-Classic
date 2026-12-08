@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__LaunchLogHistory",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__LaunchLogHistory",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Vendors/Launch/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

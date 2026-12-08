@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PaneClose",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PaneClose",
+  "parent":{
+    "name":"Hooking",
+    "path":"folders/Vendors/Pane/Hooking.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -69,34 +69,37 @@ function __CutterTick()
             return;
         }
         
+        if (__lastBind == "")
+        {
+            return;
+        }
+        
         // Do global shortcut first
-        var _shortcut = __CutterStructFindNameFromBind(__shortcutContexts[$ "global"], _bind);
+        var _shortcut = __CutterStructFindNameFromBind(__shortcutScopes[$ "global"], _bind);
         
         if (_shortcut != -1)
         {
             __CutterTrace($"Global shortcut triggered: {_shortcut}");
-            
-            __shortcutContexts[$ "global"][$ _shortcut].callback();
+            __CutterRun(__shortcutScopes[$ "global"][$ _shortcut]);
         }
         
         // Do current context next
-        if (__currentContext != undefined)
+        if (__currentScope != undefined)
         {
-            if (!variable_struct_exists(__shortcutContexts, __currentContext))
+            if (!variable_struct_exists(__shortcutScopes, __currentScope))
             {
                 return;
             }
             
-            var _shortcut = __CutterStructFindNameFromBind(__shortcutContexts[$ __currentContext], _bind);
+            var _shortcut = __CutterStructFindNameFromBind(__shortcutScopes[$ __currentScope], _bind);
             
             if (_shortcut == -1)
             {
                 return;
             }
             
-            __CutterTrace($"Context {__currentContext} shortcut triggered: {_shortcut}");
-            
-            __shortcutContexts[$ __currentContext][$ _shortcut].callback();
+            __CutterTrace($"Scope {__currentScope} shortcut triggered: {_shortcut}");
+            __CutterRun(__shortcutScopes[$ __currentScope][$ _shortcut]);
         }
     }
 }

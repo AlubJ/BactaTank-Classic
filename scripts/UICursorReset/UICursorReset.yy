@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UICursorReset",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UICursorReset",
+  "parent":{
+    "name":"Cursor",
+    "path":"folders/Lib/UI/Cursor.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

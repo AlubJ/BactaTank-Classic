@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaTextureGetFourCC",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaTextureGetFourCC",
+  "parent":{
+    "name":"Texture",
+    "path":"folders/Lib/BactaTank/Model/(System)/Texture.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

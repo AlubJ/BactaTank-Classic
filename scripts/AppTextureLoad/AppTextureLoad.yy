@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppTextureLoad",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppTextureLoad",
+  "parent":{
+    "name":"Resources",
+    "path":"folders/App/Files/Resources.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

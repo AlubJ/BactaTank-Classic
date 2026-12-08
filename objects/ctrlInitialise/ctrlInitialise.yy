@@ -11,7 +11,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Initialisation",
-    "path":"folders/Initialisation.yy",
+    "path":"folders/App/Initialisation.yy",
   },
   "parentObjectId":null,
   "persistent":false,

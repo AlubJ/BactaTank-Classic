@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaShapeAnimationRead",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaShapeAnimationRead",
+  "parent":{
+    "name":"BSA",
+    "path":"folders/Lib/BactaTank/Formats/BSA.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

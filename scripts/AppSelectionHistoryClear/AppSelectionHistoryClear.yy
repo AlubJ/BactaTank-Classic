@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppSelectionHistoryClear",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppSelectionHistoryClear",
+  "parent":{
+    "name":"Selection",
+    "path":"folders/App/Editing/Selection.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

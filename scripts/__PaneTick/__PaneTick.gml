@@ -7,7 +7,7 @@ function __PaneTick()
     with (_system)
     {
         __windowUpdated = false;
-        __windowMinimised = false;
+        __windowMinimized = false;
         
         __windowWidth = window_get_width();
         __windowHeight = window_get_height();
@@ -47,45 +47,42 @@ function __PaneTick()
         
         if (__windowWidth == 0 && __windowHeight == 0)
         {
-            __windowMinimised = true;
+            __windowMinimized = true;
         }
         
-        if (__windowCommandsAvailable)
+        if (PaneClose())
         {
-            if (window_command_check(window_command_close))
+            if (is_method(__windowCloseCallback))
             {
-                if (is_method(__windowCloseCallback))
-                {
-                    __windowCloseCallback();
-                }
-                else
-                {
-                    window_command_run(window_command_close);
-                }
+                __windowCloseCallback();
             }
-            
-            if (window_command_check(window_command_minimize))
+            else
             {
-                if (is_method(__windowMinimiseCallback))
-                {
-                    __windowMinimiseCallback();
-                }
-                else
-                {
-                    window_command_run(window_command_minimize);
-                }
+                PaneCallClose();
             }
-            
-            if (window_command_check(window_command_maximize))
+        }
+        
+        if (PaneMinimize())
+        {
+            if (is_method(__windowMinimizeCallback))
             {
-                if (is_method(__windowMaximiseCallback))
-                {
-                    __windowMaximiseCallback();
-                }
-                else
-                {
-                    window_command_run(window_command_maximize);
-                }
+                __windowMinimizeCallback();
+            }
+            else
+            {
+                PaneCallMinimize();
+            }
+        }
+        
+        if (PaneMaximize())
+        {
+            if (is_method(__windowMaximizeCallback))
+            {
+                __windowMaximizeCallback();
+            }
+            else
+            {
+                PaneCallMaximize();
             }
         }
     }

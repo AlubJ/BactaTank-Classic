@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIIconButton",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIIconButton",
+  "parent":{
+    "name":"Widgets",
+    "path":"folders/Lib/UI/Widgets.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

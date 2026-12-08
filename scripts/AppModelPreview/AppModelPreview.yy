@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppModelPreview",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppModelPreview",
+  "parent":{
+    "name":"Shared",
+    "path":"folders/App/UI/Shared.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

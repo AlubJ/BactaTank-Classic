@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"UISetIdent",
   "parent":{
-    "name":"Misc",
-    "path":"folders/Vendors/UI/Misc.yy",
+    "name":"Frame",
+    "path":"folders/Lib/UI/Frame.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

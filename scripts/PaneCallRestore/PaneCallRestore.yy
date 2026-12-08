@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PaneCallRestore",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PaneCallRestore",
+  "parent":{
+    "name":"Hooking",
+    "path":"folders/Vendors/Pane/Hooking.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

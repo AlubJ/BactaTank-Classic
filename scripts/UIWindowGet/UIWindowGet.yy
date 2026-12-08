@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIWindowGet",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIWindowGet",
+  "parent":{
+    "name":"Window",
+    "path":"folders/Lib/UI/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

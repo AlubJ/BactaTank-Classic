@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__LaunchTrace",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__LaunchTrace",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Vendors/Launch/(System)/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

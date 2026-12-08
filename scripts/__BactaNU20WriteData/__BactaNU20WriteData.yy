@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20WriteData",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20WriteData",
+  "parent":{
+    "name":"Write",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Exporter/Write.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

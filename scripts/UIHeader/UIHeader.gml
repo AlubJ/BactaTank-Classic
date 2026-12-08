@@ -9,15 +9,11 @@ function UIHeader(_text, _alignment = fa_left)
 {
     if (_alignment == fa_center)
     {
-        var _windowWidth = ImGuiGetWindowWidth() * 0.5;
-        var _textWidth = ImGuiCalcTextWidth(_text) * 0.5;
-        ImGuiSetCursorPosX(_windowWidth - _textWidth);
+        UIAlignCenter(ImGuiCalcTextWidth(_text));
     }
     else if (_alignment == fa_right)
     {
-        var _windowWidth = ImGuiGetWindowWidth();
-        var _textWidth = ImGuiCalcTextWidth(_text);
-        ImGuiSetCursorPosX(_windowWidth - _textWidth - 8);
+        UIAlignRight(ImGuiCalcTextWidth(_text));
     }
     
     ImGuiText(_text);

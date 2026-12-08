@@ -10,7 +10,7 @@ function PaneSetCloseCallback(_callback)
     
     with (_system)
     {
-        if (!is_method(_callback))
+        if (!is_callable(_callback))
         {
             __PaneError("The callback must be a function");
         }

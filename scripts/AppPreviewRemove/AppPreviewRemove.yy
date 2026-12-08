@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppPreviewRemove",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppPreviewRemove",
+  "parent":{
+    "name":"Preview",
+    "path":"folders/App/Preview.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppMementoGroup",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppMementoGroup",
+  "parent":{
+    "name":"Memento",
+    "path":"folders/App/Editing/Memento.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

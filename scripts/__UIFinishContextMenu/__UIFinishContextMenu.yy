@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIFinishContextMenu",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIFinishContextMenu",
+  "parent":{
+    "name":"ContextMenu",
+    "path":"folders/Lib/UI/(System)/ContextMenu.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20LayerFields",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20LayerFields",
+  "parent":{
+    "name":"Fields",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Fields.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

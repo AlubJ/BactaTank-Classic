@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CmdrStateGetID",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CmdrStateGetID",
+  "parent":{
+    "name":"State",
+    "path":"folders/Vendors/Cmdr/State.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

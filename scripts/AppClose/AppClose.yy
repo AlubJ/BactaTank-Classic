@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppClose",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppClose",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/App/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppAlertsShow",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppAlertsShow",
+  "parent":{
+    "name":"Issues",
+    "path":"folders/App/Editing/Issues.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaMaterialDeserialize",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaMaterialDeserialize",
+  "parent":{
+    "name":"Material",
+    "path":"folders/Lib/BactaTank/Model/Resources/Material.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

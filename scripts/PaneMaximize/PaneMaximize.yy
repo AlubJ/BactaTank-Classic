@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PaneMaximize",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PaneMaximize",
+  "parent":{
+    "name":"Hooking",
+    "path":"folders/Vendors/Pane/Hooking.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

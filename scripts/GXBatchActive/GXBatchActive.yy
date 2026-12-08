@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXBatchActive",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXBatchActive",
+  "parent":{
+    "name":"Draw",
+    "path":"folders/Vendors/GX/Draw.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

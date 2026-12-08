@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppModelSave",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppModelSave",
+  "parent":{
+    "name":"Model",
+    "path":"folders/App/Files/Model.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

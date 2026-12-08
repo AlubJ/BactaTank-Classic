@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIDockHost",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIDockHost",
+  "parent":{
+    "name":"Docking",
+    "path":"folders/Lib/UI/(System)/Docking.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

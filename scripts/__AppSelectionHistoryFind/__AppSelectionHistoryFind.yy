@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__AppSelectionHistoryFind",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__AppSelectionHistoryFind",
+  "parent":{
+    "name":"Selection",
+    "path":"folders/App/Editing/Selection.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -13,8 +13,8 @@
   ],
   "name":"scnMain",
   "parent":{
-    "name":"BactaTank Classic",
-    "path":"BactaTank Classic.yyp",
+    "name":"Initialisation",
+    "path":"folders/App/Initialisation.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

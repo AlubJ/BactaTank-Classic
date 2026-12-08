@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoPreviewSphereGet",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoPreviewSphereGet",
+  "parent":{
+    "name":"Calico",
+    "path":"folders/Lib/Calico.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

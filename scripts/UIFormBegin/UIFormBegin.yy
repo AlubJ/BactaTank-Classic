@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIFormBegin",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIFormBegin",
+  "parent":{
+    "name":"Form",
+    "path":"folders/Lib/UI/Widgets/Form.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

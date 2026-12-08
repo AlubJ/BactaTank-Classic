@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIWindowCanTakeKeyboard",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIWindowCanTakeKeyboard",
+  "parent":{
+    "name":"Window",
+    "path":"folders/Lib/UI/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

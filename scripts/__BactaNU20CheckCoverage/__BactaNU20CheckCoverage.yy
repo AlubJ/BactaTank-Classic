@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20CheckCoverage",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20CheckCoverage",
+  "parent":{
+    "name":"Debug",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Importer/Debug.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -7,12 +7,12 @@
 /// @param {Real} height The height of the window
 /// @param {Real} [x] The x of the window
 /// @param {Real} [y] The y of the window
-/// @param {Bool} [maximised] Whether the window is maximised or not
+/// @param {Bool} [maximized] Whether the window is maximized or not
 /// @param {Bool} [border] Whether the window has its border or not
 /// @param {Bool} [center] Whether the window has is centered or not
 /// @param {Real} [minWidth] The minimum width of the window
 /// @param {Real} [minHeight] The minimum height of the window
-function PaneSet(_width, _height, _x = undefined, _y = undefined, _maximised = false, _border = true, _center = false, _minWidth = undefined, _minHeight = undefined)
+function PaneSet(_width, _height, _x = undefined, _y = undefined, _maximized = false, _border = true, _center = false, _minWidth = undefined, _minHeight = undefined)
 {
     static _system = __PaneSystem();
     
@@ -33,8 +33,8 @@ function PaneSet(_width, _height, _x = undefined, _y = undefined, _maximised = f
             var _displayWidth = display_get_width();
             var _displayHeight = display_get_height();
             
-            _x = clamp(_x, 0, _width - _displayWidth);
-            _y = clamp(_y, 0, _height - _displayHeight);
+            _x = clamp(_x, 0, max(0, _displayWidth - _width));
+            _y = clamp(_y, 0, max(0, _displayHeight - _height));
             
             window_set_position(_x, _y);
         }
@@ -53,5 +53,10 @@ function PaneSet(_width, _height, _x = undefined, _y = undefined, _maximised = f
         }
         
         window_set_showborder(_border);
+        
+        if (_maximized && !PaneGetMaximized())
+        {
+            PaneCallMaximize();
+        }
     }
 }

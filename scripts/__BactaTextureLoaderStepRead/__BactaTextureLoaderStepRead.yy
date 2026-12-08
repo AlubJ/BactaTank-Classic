@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaTextureLoaderStepRead",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaTextureLoaderStepRead",
+  "parent":{
+    "name":"Steps",
+    "path":"folders/Lib/BactaTank/Tasks/Texture/Steps.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

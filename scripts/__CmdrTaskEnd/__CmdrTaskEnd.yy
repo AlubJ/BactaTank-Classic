@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CmdrTaskEnd",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CmdrTaskEnd",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Vendors/Cmdr/(System)/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

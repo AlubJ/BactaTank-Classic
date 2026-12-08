@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoStepUploadTextures",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoStepUploadTextures",
+  "parent":{
+    "name":"Texture",
+    "path":"folders/Lib/Calico/Texture.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

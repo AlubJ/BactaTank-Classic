@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppMaterialInspector",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppMaterialInspector",
+  "parent":{
+    "name":"Inspectors",
+    "path":"folders/App/UI/Window/Inspectors.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

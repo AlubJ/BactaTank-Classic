@@ -20,17 +20,20 @@ function __PaneSystem()
         __windowYLast = window_get_y();
         
         __windowUpdated = false;
-        __windowMinimised = false;
+        __windowMinimized = false;
         
-        __windowCommandsAvailable = false;
+        __windowCloseCallback = undefined;
+        __windowMinimizeCallback = undefined;
+        __windowMaximizeCallback = undefined;
         
         __PaneTrace($"Welcome to Pane by Alun Jones. This is v{PANE_VERSION} {PANE_DATE}");
         
-        time_source_start(time_source_create(time_source_game, 1, time_source_units_frames, function () { __PaneTick() }, [  ], -1));
-        call_later(1, time_source_units_frames, function()
+        if (!__PaneInit(window_handle()))
         {
-            __PaneCheckWindowHook();
-        }, false);
+            show_debug_message(__PaneGetLastError());
+        }
+        
+        time_source_start(time_source_create(time_source_game, 1, time_source_units_frames, function () { __PaneTick() }, [  ], -1));
     }
     
     return _system;

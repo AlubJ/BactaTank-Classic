@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppTemplatesGetCount",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppTemplatesGetCount",
+  "parent":{
+    "name":"Templates",
+    "path":"folders/App/Files/Templates.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

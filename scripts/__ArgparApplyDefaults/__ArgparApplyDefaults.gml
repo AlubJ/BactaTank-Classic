@@ -17,6 +17,7 @@ function __ArgparApplyDefaults()
             
             if (variable_struct_exists(__parsedParameters, _name))
             {
+                _i++;
                 continue;
             }
             
@@ -24,16 +25,18 @@ function __ArgparApplyDefaults()
             
             if (!is_array(_defaults) || array_length(_defaults) == 0)
             {
+                _i++;
                 continue;
             }
             
             if (array_length(_param.types) == 0)
             {
                 __parsedParameters[$ _name] = _defaults[0];
+                _i++;
                 continue;
             }
             
-            if (array_length(defaults) == 1)
+            if (array_length(_defaults) == 1)
             {
                 __parsedParameters[$ _name] = _defaults[0];
             }

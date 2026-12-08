@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoShutdown",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoShutdown",
+  "parent":{
+    "name":"Calico",
+    "path":"folders/Lib/Calico.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

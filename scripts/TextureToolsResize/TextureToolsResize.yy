@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"TextureToolsResize",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"TextureToolsResize",
+  "parent":{
+    "name":"TextureTools",
+    "path":"folders/Vendors/TextureTools.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

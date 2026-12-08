@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__LaunchConstants",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__LaunchConstants",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Vendors/Launch/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

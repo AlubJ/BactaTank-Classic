@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIItemLeftClicked",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIItemLeftClicked",
+  "parent":{
+    "name":"State",
+    "path":"folders/Lib/UI/Widgets/State.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

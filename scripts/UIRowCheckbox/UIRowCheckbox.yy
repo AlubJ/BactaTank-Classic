@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIRowCheckbox",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIRowCheckbox",
+  "parent":{
+    "name":"Row",
+    "path":"folders/Lib/UI/Widgets/Row.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaBufferWriteBuffer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaBufferWriteBuffer",
+  "parent":{
+    "name":"Serialization",
+    "path":"folders/Lib/BactaTank/Model/Serialization.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

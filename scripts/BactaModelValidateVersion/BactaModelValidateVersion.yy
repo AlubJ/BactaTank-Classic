@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaModelValidateVersion",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaModelValidateVersion",
+  "parent":{
+    "name":"Model",
+    "path":"folders/Lib/BactaTank/Model.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

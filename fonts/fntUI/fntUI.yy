@@ -352,7 +352,7 @@
   "name":"fntUI",
   "parent":{
     "name":"(System)",
-    "path":"folders/Vendors/UI/(System).yy",
+    "path":"folders/Lib/UI/(System).yy",
   },
   "pointRounding":0,
   "ranges":[

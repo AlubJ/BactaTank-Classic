@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20ImporterStepStructures",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20ImporterStepStructures",
+  "parent":{
+    "name":"Steps",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Importer/Steps.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

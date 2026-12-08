@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaBufferSkipAlign",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaBufferSkipAlign",
+  "parent":{
+    "name":"Serialization",
+    "path":"folders/Lib/BactaTank/Model/Serialization.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

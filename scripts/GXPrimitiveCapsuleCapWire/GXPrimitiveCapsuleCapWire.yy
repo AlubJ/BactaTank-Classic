@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXPrimitiveCapsuleCapWire",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXPrimitiveCapsuleCapWire",
+  "parent":{
+    "name":"Primitives",
+    "path":"folders/Vendors/GX/Primitives.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

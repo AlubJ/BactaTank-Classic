@@ -1,0 +1,2 @@
+The fields scripts in this folder define the memory layout of the data inside of the NU20. These act in place of
+c++ structs and arrays and are converted to GML garbage-collected structs and arrays on the import step.

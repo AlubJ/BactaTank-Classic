@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppIssuesText",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppIssuesText",
+  "parent":{
+    "name":"Issues",
+    "path":"folders/App/Editing/Issues.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

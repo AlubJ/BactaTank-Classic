@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__AppTick",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__AppTick",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/App/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

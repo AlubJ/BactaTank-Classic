@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"BactaModel",
   "parent":{
-    "name":"BactaModel",
-    "path":"folders/BactaTank/BactaModel.yy",
+    "name":"Model",
+    "path":"folders/Lib/BactaTank/Model.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

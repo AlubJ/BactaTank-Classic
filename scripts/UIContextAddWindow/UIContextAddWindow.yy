@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIContextAddWindow",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIContextAddWindow",
+  "parent":{
+    "name":"Context",
+    "path":"folders/Lib/UI/Context.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

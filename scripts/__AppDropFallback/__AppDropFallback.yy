@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__AppDropFallback",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__AppDropFallback",
+  "parent":{
+    "name":"Drop",
+    "path":"folders/App/Files/Drop.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIError",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIError",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Lib/UI/(System)/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

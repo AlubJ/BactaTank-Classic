@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"StashDirectoryAdd",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"StashDirectoryAdd",
+  "parent":{
+    "name":"Directories",
+    "path":"folders/Vendors/Stash/Directories.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

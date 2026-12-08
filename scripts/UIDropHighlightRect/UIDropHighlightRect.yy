@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIDropHighlightRect",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIDropHighlightRect",
+  "parent":{
+    "name":"Drop",
+    "path":"folders/Lib/UI/Drop.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

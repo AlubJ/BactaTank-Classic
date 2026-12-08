@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIDependentBegin",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIDependentBegin",
+  "parent":{
+    "name":"Group",
+    "path":"folders/Lib/UI/Widgets/Group.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CmdrSystem",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CmdrSystem",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Vendors/Cmdr/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

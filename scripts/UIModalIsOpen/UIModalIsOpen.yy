@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIModalIsOpen",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIModalIsOpen",
+  "parent":{
+    "name":"Modal",
+    "path":"folders/Lib/UI/Modal.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CmdrCommandRun",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CmdrCommandRun",
+  "parent":{
+    "name":"Command",
+    "path":"folders/Vendors/Cmdr/Command.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

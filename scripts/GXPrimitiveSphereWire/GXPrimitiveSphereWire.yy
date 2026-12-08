@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXPrimitiveSphereWire",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXPrimitiveSphereWire",
+  "parent":{
+    "name":"Primitives",
+    "path":"folders/Vendors/GX/Primitives.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

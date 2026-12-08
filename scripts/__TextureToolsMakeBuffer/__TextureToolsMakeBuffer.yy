@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__TextureToolsMakeBuffer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__TextureToolsMakeBuffer",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Vendors/TextureTools/(System)/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

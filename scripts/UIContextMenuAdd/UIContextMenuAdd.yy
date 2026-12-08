@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIContextMenuAdd",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIContextMenuAdd",
+  "parent":{
+    "name":"ContextMenu",
+    "path":"folders/Lib/UI/ContextMenu.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

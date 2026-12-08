@@ -2,5 +2,5 @@
 
 function __ReggieError(_string)
 {
-    show_error($" \Reggie:\n{_string}\n ", true);
+    show_error($" \nReggie:\n{_string}\n ", true);
 }

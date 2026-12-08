@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaMaterialGetTextureFields",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaMaterialGetTextureFields",
+  "parent":{
+    "name":"Material",
+    "path":"folders/Lib/BactaTank/Model/Resources/Material.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

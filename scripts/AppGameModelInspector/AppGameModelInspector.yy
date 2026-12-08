@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppGameModelInspector",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppGameModelInspector",
+  "parent":{
+    "name":"Inspectors",
+    "path":"folders/App/UI/Window/Inspectors.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

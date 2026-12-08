@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20ParseAnimationEndFrames",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20ParseAnimationEndFrames",
+  "parent":{
+    "name":"Parse",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Importer/Parse.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

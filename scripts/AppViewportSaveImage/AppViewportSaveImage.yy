@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppViewportSaveImage",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppViewportSaveImage",
+  "parent":{
+    "name":"Export",
+    "path":"folders/App/Files/Export.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoInterfaceScreen",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoInterfaceScreen",
+  "parent":{
+    "name":"Interface",
+    "path":"folders/Lib/Calico/Interface.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

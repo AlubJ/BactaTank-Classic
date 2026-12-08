@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppIndexRange",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppIndexRange",
+  "parent":{
+    "name":"Selection",
+    "path":"folders/App/Editing/Selection.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

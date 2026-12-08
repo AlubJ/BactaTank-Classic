@@ -2,7 +2,7 @@
 
 function __PaneTrace()
 {
-    var _string = "Pane: ";
+    var _string = "[Pane] ";
     
     var _i = 0;
     repeat(argument_count)
@@ -11,7 +11,7 @@ function __PaneTrace()
         ++_i;
     }
     
-    show_debug_message(_string);
+    LaunchLog(_string);
     
     return _string;
 }

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20GetMaterialSize",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20GetMaterialSize",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Core/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

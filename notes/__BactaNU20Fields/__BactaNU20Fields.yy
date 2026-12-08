@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"__BactaNU20Fields",
+  "name":"__BactaNU20Fields",
+  "parent":{
+    "name":"Fields",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Fields.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

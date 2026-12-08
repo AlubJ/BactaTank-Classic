@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIRenderModals",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIRenderModals",
+  "parent":{
+    "name":"Modal",
+    "path":"folders/Lib/UI/(System)/Modal.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

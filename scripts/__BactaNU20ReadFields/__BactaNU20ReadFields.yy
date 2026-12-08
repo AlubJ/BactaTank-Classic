@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20ReadFields",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20ReadFields",
+  "parent":{
+    "name":"Read",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Core/Read.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__AppDebugBytes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__AppDebugBytes",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/App/UI/Window/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

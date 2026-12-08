@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppDisplayApply",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppDisplayApply",
+  "parent":{
+    "name":"Display",
+    "path":"folders/App/Display.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

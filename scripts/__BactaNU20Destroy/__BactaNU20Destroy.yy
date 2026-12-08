@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20Destroy",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20Destroy",
+  "parent":{
+    "name":"Core",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Core.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

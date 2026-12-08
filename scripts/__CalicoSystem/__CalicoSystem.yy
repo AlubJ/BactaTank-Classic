@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CalicoSystem",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CalicoSystem",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Lib/Calico/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

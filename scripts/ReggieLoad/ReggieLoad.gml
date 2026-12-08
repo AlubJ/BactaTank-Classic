@@ -1,36 +1,51 @@
 // Feather disable all
 
-///
-/// Load the config
-/// 
 function ReggieLoad()
 {
     static _system = __ReggieSystem();
     
     with (_system)
     {
-        var _file = __saveDirectory + REGGIE_CONFIG_NAME;
+        __raw = {  };
+        var _result = 0;
         
-        if (__config == undefined)
+        if (file_exists(__configFile))
         {
-            __ReggieTrace("Generating the default config");
-            
-            // TODO: Rather than this I need to add an update function to each config register
-            __config = variable_clone(__registers);
-        }
-        
-        if (file_exists(_file))
-        {
-            var _buffer = buffer_load(_file);
-            var _json = json_parse(buffer_read(_buffer, buffer_text));
-            
+            var _buffer = buffer_load(__configFile);
+            var _jsonString = buffer_read(_buffer, buffer_text);
             buffer_delete(_buffer);
             
-            __ReggieStructClone(_json, __config);
+            try
+            {
+                var _parsed = json_parse(_jsonString);
+                
+                if (is_struct(_parsed))
+                {
+                    __raw = _parsed;
+                    _result = 2;
+                }
+            }
+            catch (_e) { }
             
-            __ReggieTrace("Successfully loaded config");
+            if (_result != 2)
+            {
+                _result = 1;
+                file_copy(__configFile, __configFile + ".bad");
+            }
         }
         
-        ReggieSave();
+        var _sections = variable_struct_get_names(__configDefinitions);
+        
+        for (var _i = 0; _i < array_length(_sections); _i++)
+        {
+            var _properties = variable_struct_get_names(__configDefinitions[$ _sections[_i]]);
+            
+            for (var _j = 0; _j < array_length(_properties); _j++)
+            {
+                __ReggieResolve(_sections[_i], _properties[_j]);
+            }
+        }
+        
+        return _result;
     }
 }

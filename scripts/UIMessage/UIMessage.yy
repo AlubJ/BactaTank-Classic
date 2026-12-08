@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIMessage",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIMessage",
+  "parent":{
+    "name":"Modal",
+    "path":"folders/Lib/UI/Modal.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

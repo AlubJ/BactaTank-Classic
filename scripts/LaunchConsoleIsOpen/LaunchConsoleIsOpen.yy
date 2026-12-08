@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"LaunchConsoleIsOpen",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"LaunchConsoleIsOpen",
+  "parent":{
+    "name":"Console",
+    "path":"folders/Vendors/Launch/Console.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

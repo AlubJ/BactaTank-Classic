@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__AppSystem",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__AppSystem",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/App/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

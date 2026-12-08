@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoScene",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoScene",
+  "parent":{
+    "name":"Constructors",
+    "path":"folders/Lib/Calico/Constructors.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

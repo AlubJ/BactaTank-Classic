@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXDebugGetVideoMemory",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXDebugGetVideoMemory",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Vendors/GX/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

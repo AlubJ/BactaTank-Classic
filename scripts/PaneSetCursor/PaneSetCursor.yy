@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"PaneSetCursor",
   "parent":{
-    "name":"Pane",
-    "path":"folders/Vendors/Pane.yy",
+    "name":"Generic",
+    "path":"folders/Vendors/Pane/Generic.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppHistoryWindow",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppHistoryWindow",
+  "parent":{
+    "name":"Window",
+    "path":"folders/App/UI/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

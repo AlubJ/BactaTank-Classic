@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppUVViewerWindow",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppUVViewerWindow",
+  "parent":{
+    "name":"Window",
+    "path":"folders/App/UI/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

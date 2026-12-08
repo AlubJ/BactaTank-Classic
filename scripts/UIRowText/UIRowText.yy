@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIRowText",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIRowText",
+  "parent":{
+    "name":"Row",
+    "path":"folders/Lib/UI/Widgets/Row.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

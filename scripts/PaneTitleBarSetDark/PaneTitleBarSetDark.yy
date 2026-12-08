@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PaneTitleBarSetDark",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PaneTitleBarSetDark",
+  "parent":{
+    "name":"TitleBar",
+    "path":"folders/Vendors/Pane/TitleBar.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

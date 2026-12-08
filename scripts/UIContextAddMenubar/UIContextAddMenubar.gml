@@ -3,9 +3,9 @@
 ///
 /// Add a new menubar
 ///
-/// @param {Function} menubar The menubar function to use
 /// @param {String} context The name of the context it sits in
-function UIContextAddMenubar(_menubar, _context)
+/// @param {Function} menubar The menubar function to use
+function UIContextAddMenubar(_context, _menubar)
 {
     static _system = __UISystem();
     

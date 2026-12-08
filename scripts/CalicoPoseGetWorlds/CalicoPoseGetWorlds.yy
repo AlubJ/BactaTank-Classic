@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoPoseGetWorlds",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoPoseGetWorlds",
+  "parent":{
+    "name":"Pose",
+    "path":"folders/Lib/Calico/Pose.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

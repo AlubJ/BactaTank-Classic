@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__TextureToolsTrace",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__TextureToolsTrace",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Vendors/TextureTools/(System)/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

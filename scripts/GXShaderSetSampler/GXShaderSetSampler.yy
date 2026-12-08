@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXShaderSetSampler",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXShaderSetSampler",
+  "parent":{
+    "name":"Shader",
+    "path":"folders/Vendors/GX/Shader.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

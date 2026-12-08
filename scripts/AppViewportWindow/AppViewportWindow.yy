@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppViewportWindow",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppViewportWindow",
+  "parent":{
+    "name":"Window",
+    "path":"folders/App/UI/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

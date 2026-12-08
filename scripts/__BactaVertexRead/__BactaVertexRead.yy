@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaVertexRead",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaVertexRead",
+  "parent":{
+    "name":"Vertex",
+    "path":"folders/Lib/BactaTank/Model/(System)/Vertex.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIWindowCanTakeMouse",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIWindowCanTakeMouse",
+  "parent":{
+    "name":"Window",
+    "path":"folders/Lib/UI/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

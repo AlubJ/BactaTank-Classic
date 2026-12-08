@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIComboIconLabel",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIComboIconLabel",
+  "parent":{
+    "name":"Row",
+    "path":"folders/Lib/UI/Widgets/Row.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

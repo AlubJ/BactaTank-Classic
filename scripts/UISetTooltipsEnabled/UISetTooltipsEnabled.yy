@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UISetTooltipsEnabled",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UISetTooltipsEnabled",
+  "parent":{
+    "name":"Tooltips",
+    "path":"folders/Lib/UI/Widgets/Tooltips.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

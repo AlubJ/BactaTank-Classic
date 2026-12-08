@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ReggieDefine",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ReggieDefine",
+  "parent":{
+    "name":"Reggie",
+    "path":"folders/Vendors/Reggie.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

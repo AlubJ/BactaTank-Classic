@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppBindTooltip",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppBindTooltip",
+  "parent":{
+    "name":"Editing",
+    "path":"folders/App/Editing.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

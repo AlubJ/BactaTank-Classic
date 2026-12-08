@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppListItems",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppListItems",
+  "parent":{
+    "name":"Shared",
+    "path":"folders/App/UI/Shared.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

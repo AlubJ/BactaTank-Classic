@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXShaderSetConstantBuffer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXShaderSetConstantBuffer",
+  "parent":{
+    "name":"Shader",
+    "path":"folders/Vendors/GX/Shader.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

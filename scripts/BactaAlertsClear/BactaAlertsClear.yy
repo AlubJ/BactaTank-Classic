@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaAlertsClear",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaAlertsClear",
+  "parent":{
+    "name":"Alerts",
+    "path":"folders/Lib/BactaTank/Alerts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

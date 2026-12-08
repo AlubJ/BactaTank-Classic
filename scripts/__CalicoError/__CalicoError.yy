@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CalicoError",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CalicoError",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Lib/Calico/(System)/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

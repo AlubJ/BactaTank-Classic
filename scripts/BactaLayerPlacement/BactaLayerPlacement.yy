@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaLayerPlacement",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaLayerPlacement",
+  "parent":{
+    "name":"Layer",
+    "path":"folders/Lib/BactaTank/Model/Resources/Layer.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

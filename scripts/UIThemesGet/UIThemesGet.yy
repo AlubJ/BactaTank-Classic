@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIThemesGet",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIThemesGet",
+  "parent":{
+    "name":"Theme",
+    "path":"folders/Lib/UI/Theme.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

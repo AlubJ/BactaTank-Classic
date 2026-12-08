@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIWidgetCommitted",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIWidgetCommitted",
+  "parent":{
+    "name":"State",
+    "path":"folders/Lib/UI/Widgets/State.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

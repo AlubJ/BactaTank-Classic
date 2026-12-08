@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20RegisterDisplayList",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20RegisterDisplayList",
+  "parent":{
+    "name":"Register",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Importer/Register.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

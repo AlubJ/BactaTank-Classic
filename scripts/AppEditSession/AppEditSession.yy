@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppEditSession",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppEditSession",
+  "parent":{
+    "name":"Inspectors",
+    "path":"folders/App/UI/Window/Inspectors.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXPrimitiveCapsuleBodySolid",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXPrimitiveCapsuleBodySolid",
+  "parent":{
+    "name":"Primitives",
+    "path":"folders/Vendors/GX/Primitives.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

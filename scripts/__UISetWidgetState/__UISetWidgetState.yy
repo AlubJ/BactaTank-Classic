@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UISetWidgetState",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UISetWidgetState",
+  "parent":{
+    "name":"Widget",
+    "path":"folders/Lib/UI/(System)/Widget.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"UIContextAddMenubar",
   "parent":{
-    "name":"UI",
-    "path":"folders/Vendors/UI.yy",
+    "name":"Context",
+    "path":"folders/Lib/UI/Context.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

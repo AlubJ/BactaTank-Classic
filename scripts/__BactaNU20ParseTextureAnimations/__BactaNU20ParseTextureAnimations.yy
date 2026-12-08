@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20ParseTextureAnimations",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20ParseTextureAnimations",
+  "parent":{
+    "name":"Parse",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Importer/Parse.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

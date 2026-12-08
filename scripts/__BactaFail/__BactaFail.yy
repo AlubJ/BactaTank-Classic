@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaFail",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaFail",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Lib/BactaTank/(System)/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

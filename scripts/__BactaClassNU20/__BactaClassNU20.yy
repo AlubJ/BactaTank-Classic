@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaClassNU20",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaClassNU20",
+  "parent":{
+    "name":"Core",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Core.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PaneTitleBarSetLight",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PaneTitleBarSetLight",
+  "parent":{
+    "name":"TitleBar",
+    "path":"folders/Vendors/Pane/TitleBar.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

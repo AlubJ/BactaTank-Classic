@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXShutdown",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXShutdown",
+  "parent":{
+    "name":"GX",
+    "path":"folders/Vendors/GX.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

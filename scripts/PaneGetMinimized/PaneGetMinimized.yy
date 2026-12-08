@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PaneGetMinimized",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PaneGetMinimized",
+  "parent":{
+    "name":"Generic",
+    "path":"folders/Vendors/Pane/Generic.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

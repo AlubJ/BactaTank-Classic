@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__AppDropAccept",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__AppDropAccept",
+  "parent":{
+    "name":"Drop",
+    "path":"folders/App/Files/Drop.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

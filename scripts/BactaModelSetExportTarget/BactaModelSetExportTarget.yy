@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaModelSetExportTarget",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaModelSetExportTarget",
+  "parent":{
+    "name":"Session",
+    "path":"folders/Lib/BactaTank/Model/Session.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

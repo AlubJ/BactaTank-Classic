@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXShaderGetRenderState",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXShaderGetRenderState",
+  "parent":{
+    "name":"Shader",
+    "path":"folders/Vendors/GX/Shader.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

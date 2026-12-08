@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaAnimationReadCurve",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaAnimationReadCurve",
+  "parent":{
+    "name":"AN3",
+    "path":"folders/Lib/BactaTank/Formats/AN3.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

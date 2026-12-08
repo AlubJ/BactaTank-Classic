@@ -9,7 +9,7 @@ function UIFrameDraw()
     
     with (_system)
     {
-        draw_clear(__currentBackgroundColour);
+        draw_clear(__backgroundColor);
         __imGuiContext.Draw();
     }
 }

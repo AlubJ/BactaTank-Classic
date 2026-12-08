@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaEulerQuat",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaEulerQuat",
+  "parent":{
+    "name":"Sampling",
+    "path":"folders/Lib/BactaTank/Animation/Sampling.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CalicoFrustumPlanes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CalicoFrustumPlanes",
+  "parent":{
+    "name":"Mesh",
+    "path":"folders/Lib/Calico/Mesh.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

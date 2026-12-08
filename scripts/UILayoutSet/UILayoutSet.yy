@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UILayoutSet",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UILayoutSet",
+  "parent":{
+    "name":"Layout",
+    "path":"folders/Lib/UI/Layout.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

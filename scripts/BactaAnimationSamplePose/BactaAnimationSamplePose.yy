@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaAnimationSamplePose",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaAnimationSamplePose",
+  "parent":{
+    "name":"Sampling",
+    "path":"folders/Lib/BactaTank/Animation/Sampling.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

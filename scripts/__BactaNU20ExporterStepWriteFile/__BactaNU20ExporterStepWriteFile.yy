@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20ExporterStepWriteFile",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20ExporterStepWriteFile",
+  "parent":{
+    "name":"Steps",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Exporter/Steps.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

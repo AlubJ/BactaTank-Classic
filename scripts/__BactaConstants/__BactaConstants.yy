@@ -6,7 +6,7 @@
   "name":"__BactaConstants",
   "parent":{
     "name":"(System)",
-    "path":"folders/BactaTank/(System).yy",
+    "path":"folders/Lib/BactaTank/(System).yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

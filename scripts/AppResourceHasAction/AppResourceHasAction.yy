@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppResourceHasAction",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppResourceHasAction",
+  "parent":{
+    "name":"Resources",
+    "path":"folders/App/Files/Resources.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

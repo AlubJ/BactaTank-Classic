@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CmdrTaskCancel",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CmdrTaskCancel",
+  "parent":{
+    "name":"Task",
+    "path":"folders/Vendors/Cmdr/Task.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

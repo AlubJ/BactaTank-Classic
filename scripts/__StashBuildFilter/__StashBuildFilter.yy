@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"__StashBuildFilter",
   "parent":{
-    "name":"FileTypes",
-    "path":"folders/Vendors/Stash/FileTypes.yy",
+    "name":"(System)",
+    "path":"folders/Vendors/Stash/(System).yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

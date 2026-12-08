@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"__BactaConfig",
   "parent":{
-    "name":"Config",
-    "path":"folders/BactaTank/Config.yy",
+    "name":"(System)",
+    "path":"folders/Lib/BactaTank/(System).yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

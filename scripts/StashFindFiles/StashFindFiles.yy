@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"StashFindFiles",
   "parent":{
-    "name":"Stash",
-    "path":"folders/Vendors/Stash.yy",
+    "name":"File System",
+    "path":"folders/Vendors/Stash/File System.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

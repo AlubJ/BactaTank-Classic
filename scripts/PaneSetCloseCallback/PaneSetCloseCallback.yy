@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"PaneSetCloseCallback",
   "parent":{
-    "name":"Pane",
-    "path":"folders/Vendors/Pane.yy",
+    "name":"Hooking",
+    "path":"folders/Vendors/Pane/Hooking.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

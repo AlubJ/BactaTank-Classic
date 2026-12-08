@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppAnimationExport",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppAnimationExport",
+  "parent":{
+    "name":"Export",
+    "path":"folders/App/Files/Export.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

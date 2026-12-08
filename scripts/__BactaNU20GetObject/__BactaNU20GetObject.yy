@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaNU20GetObject",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaNU20GetObject",
+  "parent":{
+    "name":"Registry",
+    "path":"folders/Lib/BactaTank/Formats/NU20/(System)/Core/Registry.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

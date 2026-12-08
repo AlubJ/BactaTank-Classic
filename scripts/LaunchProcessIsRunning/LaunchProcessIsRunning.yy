@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"LaunchProcessIsRunning",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"LaunchProcessIsRunning",
+  "parent":{
+    "name":"Process",
+    "path":"folders/Vendors/Launch/Process.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

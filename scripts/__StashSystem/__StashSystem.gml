@@ -18,6 +18,8 @@ function __StashSystem()
         __stashDirectories = {  };
         
         __filetypes = {  };
+        __fileHandlers = {  };
+        __files = {  };
         
         __StashTrace($"Welcome to Stash by Alun Jones. This is v{STASH_VERSION} {STASH_DATE}");
     }

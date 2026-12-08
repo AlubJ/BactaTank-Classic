@@ -1,4 +1,4 @@
-if (!PaneGetMinimised())
+if (!PaneGetMinimized())
 {
     UIFrameBegin();
 }

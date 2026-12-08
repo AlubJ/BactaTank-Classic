@@ -6,7 +6,7 @@
   "name":"UIIconGet",
   "parent":{
     "name":"Icons",
-    "path":"folders/Vendors/UI/Icons.yy",
+    "path":"folders/Lib/UI/Icons.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

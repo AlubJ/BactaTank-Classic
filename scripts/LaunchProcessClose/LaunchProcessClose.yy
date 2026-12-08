@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"LaunchProcessClose",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"LaunchProcessClose",
+  "parent":{
+    "name":"Process",
+    "path":"folders/Vendors/Launch/Process.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

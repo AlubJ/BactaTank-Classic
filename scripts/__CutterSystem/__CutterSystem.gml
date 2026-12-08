@@ -90,20 +90,30 @@ function __CutterSystem()
         __keyboardMappings[$ string("8")] = ord("8");
         __keyboardMappings[$ string("9")] = ord("9");
         
+        __keyboardMappings[$ "["] = 219; // VK_OEM_4
+        __keyboardMappings[$ "]"] = 221; // VK_OEM_6
+        
         if (CUTTER_ON_MACOS)
         {
             __keyboardMappings[$ "Ctrl"] = 92; // Swap control key for command key
         }
         
-        __shortcutContexts = {
+        __shortcutScopes = {
             "global": {},
         };
-        
-        __currentContext = undefined;
+        __currentScope = undefined;
         
         __detectionEnabled = true;
-        
         __lastBind = "";
+        
+        __cmdrExists = false;
+        
+        try
+        {
+            CmdrCommandExists("");
+            __cmdrExists = true;
+        }
+        catch (_e) { }
         
         __CutterTrace($"Welcome to Cutter by Alun Jones. This is v{CUTTER_VERSION} {CUTTER_DATE}");
         

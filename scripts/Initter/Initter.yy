@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Initter",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Initter",
+  "parent":{
+    "name":"Initter",
+    "path":"folders/App/Initialisation/Initter.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

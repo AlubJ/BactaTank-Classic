@@ -9,6 +9,14 @@ function UIFrameEnd()
     
     with (_system)
     {
+        __UIDropEnd();
+        
+        if (__fontPushed)
+        {
+            ImGuiPopFont();
+            __fontPushed = false;
+        }
+        
         __imGuiContext.FrameEnd();
     }
 }

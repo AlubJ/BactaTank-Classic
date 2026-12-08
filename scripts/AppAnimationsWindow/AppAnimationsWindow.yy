@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppAnimationsWindow",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppAnimationsWindow",
+  "parent":{
+    "name":"Preview",
+    "path":"folders/App/UI/Window/Preview.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

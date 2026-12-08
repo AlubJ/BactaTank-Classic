@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIUpdateShortcuts",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIUpdateShortcuts",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Lib/UI/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

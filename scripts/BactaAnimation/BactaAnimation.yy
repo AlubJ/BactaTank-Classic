@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaAnimation",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaAnimation",
+  "parent":{
+    "name":"Animation",
+    "path":"folders/Lib/BactaTank/Animation.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

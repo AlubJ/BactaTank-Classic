@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaArmatureLoad",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaArmatureLoad",
+  "parent":{
+    "name":"Armature",
+    "path":"folders/Lib/BactaTank/Model/Resources/Armature.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

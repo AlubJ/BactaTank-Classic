@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXDrawIndexed",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXDrawIndexed",
+  "parent":{
+    "name":"Draw",
+    "path":"folders/Vendors/GX/Draw.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

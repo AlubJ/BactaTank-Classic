@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIContextWindows",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIContextWindows",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Lib/UI/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

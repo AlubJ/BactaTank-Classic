@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UICursorSet",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UICursorSet",
+  "parent":{
+    "name":"Cursor",
+    "path":"folders/Lib/UI/Cursor.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

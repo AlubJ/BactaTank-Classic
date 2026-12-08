@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppLayerInspector",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppLayerInspector",
+  "parent":{
+    "name":"Inspectors",
+    "path":"folders/App/UI/Window/Inspectors.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

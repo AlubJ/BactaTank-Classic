@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"LaunchLogClearHistory",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"LaunchLogClearHistory",
+  "parent":{
+    "name":"Log",
+    "path":"folders/Vendors/Launch/Log.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

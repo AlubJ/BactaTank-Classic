@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaMatrix3Multiply",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaMatrix3Multiply",
+  "parent":{
+    "name":"Sampling",
+    "path":"folders/Lib/BactaTank/Animation/Sampling.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

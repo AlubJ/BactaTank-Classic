@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaBitfield",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaBitfield",
+  "parent":{
+    "name":"Utilities",
+    "path":"folders/Lib/BactaTank/Utilities.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

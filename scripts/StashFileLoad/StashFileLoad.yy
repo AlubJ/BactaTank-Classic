@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"StashFileLoad",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"StashFileLoad",
+  "parent":{
+    "name":"Files",
+    "path":"folders/Vendors/Stash/Files.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GXDebugSetTiming",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GXDebugSetTiming",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Vendors/GX/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

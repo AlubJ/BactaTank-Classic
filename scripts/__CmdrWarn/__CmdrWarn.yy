@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CmdrWarn",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CmdrWarn",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Vendors/Cmdr/(System)/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

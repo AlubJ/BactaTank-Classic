@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UITreeItem",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UITreeItem",
+  "parent":{
+    "name":"Tree",
+    "path":"folders/Lib/UI/Widgets/Tree.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

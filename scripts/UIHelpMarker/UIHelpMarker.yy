@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIHelpMarker",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIHelpMarker",
+  "parent":{
+    "name":"Tooltips",
+    "path":"folders/Lib/UI/Widgets/Tooltips.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

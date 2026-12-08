@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__GXSystem",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__GXSystem",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Vendors/GX/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

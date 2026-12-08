@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoPoseGet",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoPoseGet",
+  "parent":{
+    "name":"Pose",
+    "path":"folders/Lib/Calico/Pose.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

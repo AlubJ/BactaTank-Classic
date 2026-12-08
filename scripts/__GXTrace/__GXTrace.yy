@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__GXTrace",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__GXTrace",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Vendors/GX/(System)/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

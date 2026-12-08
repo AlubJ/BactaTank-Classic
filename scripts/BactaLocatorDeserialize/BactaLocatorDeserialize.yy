@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaLocatorDeserialize",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaLocatorDeserialize",
+  "parent":{
+    "name":"Locator",
+    "path":"folders/Lib/BactaTank/Model/Resources/Locator.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

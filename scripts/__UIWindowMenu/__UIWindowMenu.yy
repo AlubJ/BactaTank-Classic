@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIWindowMenu",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIWindowMenu",
+  "parent":{
+    "name":"Window",
+    "path":"folders/Lib/UI/(System)/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

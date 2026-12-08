@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIIconToggle",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIIconToggle",
+  "parent":{
+    "name":"Widgets",
+    "path":"folders/Lib/UI/Widgets.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

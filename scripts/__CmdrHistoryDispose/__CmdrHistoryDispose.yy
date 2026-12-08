@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CmdrHistoryDispose",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CmdrHistoryDispose",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Vendors/Cmdr/(System)/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

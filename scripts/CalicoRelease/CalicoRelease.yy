@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoRelease",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoRelease",
+  "parent":{
+    "name":"Calico",
+    "path":"folders/Lib/Calico.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

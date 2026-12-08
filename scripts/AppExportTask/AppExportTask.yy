@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppExportTask",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppExportTask",
+  "parent":{
+    "name":"Resources",
+    "path":"folders/App/Files/Resources.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

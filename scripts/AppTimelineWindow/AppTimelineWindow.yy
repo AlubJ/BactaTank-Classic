@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppTimelineWindow",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppTimelineWindow",
+  "parent":{
+    "name":"Preview",
+    "path":"folders/App/UI/Window/Preview.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

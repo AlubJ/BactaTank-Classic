@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppTextureExport",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppTextureExport",
+  "parent":{
+    "name":"Resources",
+    "path":"folders/App/Files/Resources.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

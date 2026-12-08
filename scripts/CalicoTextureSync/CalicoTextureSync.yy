@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CalicoTextureSync",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CalicoTextureSync",
+  "parent":{
+    "name":"Texture",
+    "path":"folders/Lib/Calico/Texture.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -2,5 +2,5 @@
 
 function __ArgparError(_string)
 {
-    show_error($" \Argpar:\n{_string}\n ", true);
+    show_error($" \nArgpar:\n{_string}\n ", true);
 }

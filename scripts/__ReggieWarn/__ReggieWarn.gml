@@ -4,7 +4,7 @@ function __ReggieWarn(_string)
 {
     if (REGGIE_RUNNING_FROM_IDE)
     {
-        show_error($" \Reggie:\n{_string}\n ", true);
+        show_error($" \nReggie:\n{_string}\n ", true);
     }
     else
     {

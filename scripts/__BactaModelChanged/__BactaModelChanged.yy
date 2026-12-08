@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaModelChanged",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaModelChanged",
+  "parent":{
+    "name":"Helpers",
+    "path":"folders/Lib/BactaTank/Model/(System)/Helpers.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

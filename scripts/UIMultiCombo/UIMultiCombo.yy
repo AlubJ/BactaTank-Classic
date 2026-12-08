@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIMultiCombo",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIMultiCombo",
+  "parent":{
+    "name":"Widgets",
+    "path":"folders/Lib/UI/Widgets.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

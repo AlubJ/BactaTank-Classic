@@ -15,6 +15,7 @@ function ArgparRegister(_name, _aliases = [  ], _types = [  ], _default = [  ])
     }
     
     array_push(_aliases, _name);
+    
     if (is_array(_aliases))
     {
         if (array_length(_aliases) > 0)

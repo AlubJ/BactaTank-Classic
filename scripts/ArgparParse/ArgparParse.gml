@@ -3,6 +3,7 @@
 ///
 /// Parses the parameters passed into the game.
 ///
+// ArgparParse
 function ArgparParse()
 {
     static _system = __ArgparSystem();
@@ -11,10 +12,22 @@ function ArgparParse()
     {
         var _argCount = parameter_count();
         
-        var _i = 0;
-        repeat(_argCount)
+        var _i = 1;
+        while (_i < _argCount)
         {
             var _token = parameter_string(_i);
+            _i++;
+            
+            if (_token == "-game")
+            {
+                _i++;
+                continue;
+            }
+            
+            if (string_starts_with(_token, "-") && !string_starts_with(_token, ARGPAR_PARAMETER_PREFIX))
+            {
+                continue;
+            }
             
             if (!string_starts_with(_token, ARGPAR_PARAMETER_PREFIX))
             {
@@ -23,52 +36,57 @@ function ArgparParse()
                 if (!is_undefined(_positional))
                 {
                     __parsedParameters[$ _positional.name] = _token;
-                    
-                    _i++;
-                    continue;
+                }
+                else
+                {
+                    __ArgparTrace($"Unknown parameter `{_token}`");
                 }
                 
-                __ArgparTrace($"Unknown parameter \"{_token}\"");
-                _i++;
                 continue;
             }
             
-            _token = string_delete(_token, 1, string_length(ARGPAR_PARAMETER_PREFIX));
-            
-            var _param = __ArgparFindParam(_token);
+            var _name = string_delete(_token, 1, string_length(ARGPAR_PARAMETER_PREFIX));
+            var _param = __ArgparFindParam(_name);
             
             if (is_undefined(_param))
             {
-                __ArgparTrace($"Unknown parameter \"{_token}\"");
-                _i++;
+                __ArgparTrace($"Unknown parameter `{_name}`");
                 continue;
             }
             
-            var _values = [];
+            var _values = [  ];
+            var _valid = true;
             
-            var _t = 0;
-            repeat(_param.parameterCount)
+            for (var _t = 0; _t < _param.parameterCount; _t++)
             {
-                _i++;
-                
                 if (_i >= _argCount)
                 {
-                    __ArgparError($"Missing value for parameter \"{_param.name}\"");
+                    __ArgparWarn($"Missing value for parameter `{_param.name}`");
+                    _valid = false;
+                    break;
                 }
                 
                 var _raw = parameter_string(_i);
+                _i++;
                 
-                var _type = _param.types[_t];
-                
-                if (_type == ty_real)
+                if (_param.types[_t] == ty_real)
                 {
-                    _raw = real(_raw);
+                    var _number = __ArgparTryReal(_raw);
+                    
+                    if (is_undefined(_number))
+                    {
+                        __ArgparWarn($"Parameter `{_param.name}` expects a number but got `{_raw}`");
+                        _valid = false;
+                        continue;
+                    }
+                    
+                    _raw = _number;
                 }
                 
                 array_push(_values, _raw);
-                
-                _t++;
             }
+            
+            if (!_valid) continue
             
             if (array_length(_values) == 0)
             {
@@ -82,8 +100,6 @@ function ArgparParse()
             {
                 __parsedParameters[$ _param.name] = _values;
             }
-            
-            _i++;
         }
         
         __ArgparApplyDefaults();

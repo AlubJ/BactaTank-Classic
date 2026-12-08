@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppProjectPanel",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppProjectPanel",
+  "parent":{
+    "name":"Window",
+    "path":"folders/App/UI/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

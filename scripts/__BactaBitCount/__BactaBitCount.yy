@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__BactaBitCount",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__BactaBitCount",
+  "parent":{
+    "name":"BSA",
+    "path":"folders/Lib/BactaTank/Formats/BSA.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

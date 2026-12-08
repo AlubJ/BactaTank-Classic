@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__CmdrConstants",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__CmdrConstants",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Vendors/Cmdr/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

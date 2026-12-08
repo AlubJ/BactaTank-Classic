@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__ReggieResolve",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__ReggieResolve",
+  "parent":{
+    "name":"(System)",
+    "path":"folders/Vendors/Reggie/(System).yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

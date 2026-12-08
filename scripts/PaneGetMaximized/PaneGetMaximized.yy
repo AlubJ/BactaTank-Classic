@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PaneGetMaximized",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PaneGetMaximized",
+  "parent":{
+    "name":"Generic",
+    "path":"folders/Vendors/Pane/Generic.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__TextureToolsError",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__TextureToolsError",
+  "parent":{
+    "name":"Debugging",
+    "path":"folders/Vendors/TextureTools/(System)/Debugging.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaFromHex",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaFromHex",
+  "parent":{
+    "name":"Utilities",
+    "path":"folders/Lib/BactaTank/Utilities.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

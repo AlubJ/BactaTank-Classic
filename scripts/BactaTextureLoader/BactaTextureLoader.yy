@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaTextureLoader",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaTextureLoader",
+  "parent":{
+    "name":"Texture",
+    "path":"folders/Lib/BactaTank/Tasks/Texture.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

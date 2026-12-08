@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__GXExternalCall",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__GXExternalCall",
+  "parent":{
+    "name":"Externals",
+    "path":"folders/Vendors/GX/(System)/Externals.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppResourceGetCount",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppResourceGetCount",
+  "parent":{
+    "name":"Selection",
+    "path":"folders/App/Editing/Selection.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

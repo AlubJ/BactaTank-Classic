@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIContextSetLayout",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIContextSetLayout",
+  "parent":{
+    "name":"Context",
+    "path":"folders/Lib/UI/Context.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

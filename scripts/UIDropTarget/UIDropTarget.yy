@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIDropTarget",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIDropTarget",
+  "parent":{
+    "name":"Drop",
+    "path":"folders/Lib/UI/Drop.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

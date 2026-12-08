@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaNU20Importer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaNU20Importer",
+  "parent":{
+    "name":"NU20",
+    "path":"folders/Lib/BactaTank/Formats/NU20.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

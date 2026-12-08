@@ -1,28 +1,27 @@
 // Feather disable all
 
-///
-/// Set a config parameter
-/// 
-/// @param {String} name The name of the config parameter.
-/// @param {Any} value The value to set.
-function ReggieSet(_name, _value)
+function ReggieSet(_section, _property, _value)
 {
     static _system = __ReggieSystem();
     
     with (_system)
     {
-        var _key = _name;
+        if (!is_string(_section) || _section == "" || !is_string(_property) || _property == "")
+        {
+            __ReggieError($"The section or property must be a string and not empty.");
+        }
         
-        if (string_pos(_name, "."))
+        if (__configDefinitions[$ _section] == undefined || __configDefinitions[$ _section][$ _property] == undefined)
         {
-            var _split = string_split(_name, ".");
-            
-            __config[$ _split[0]] = {  };
-            __config[$ _split[0]][$ _split[1]] = _value;
+            __ReggieError($"Config has not been defined before setting it.");
         }
-        else
+        
+        if (typeof(_value) != typeof(__configDefinitions[$ _section][$ _property]))
         {
-            __config[$ _name] = _value;
+            __ReggieTrace($"Type of value does not match the default.");
+            //return false;
         }
+        
+        __config[$ _section][$ _property] = variable_clone(_value);
     }
 }

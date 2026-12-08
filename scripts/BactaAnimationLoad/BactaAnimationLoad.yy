@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaAnimationLoad",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaAnimationLoad",
+  "parent":{
+    "name":"AN3",
+    "path":"folders/Lib/BactaTank/Formats/AN3.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

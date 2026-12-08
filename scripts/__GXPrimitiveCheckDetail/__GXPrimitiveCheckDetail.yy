@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__GXPrimitiveCheckDetail",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__GXPrimitiveCheckDetail",
+  "parent":{
+    "name":"Supplementary",
+    "path":"folders/Vendors/GX/(System)/Supplementary.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

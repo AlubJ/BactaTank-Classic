@@ -6,7 +6,7 @@
   "name":"__BactaTrace",
   "parent":{
     "name":"Debugging",
-    "path":"folders/BactaTank/(System)/Debugging.yy",
+    "path":"folders/Lib/BactaTank/(System)/Debugging.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

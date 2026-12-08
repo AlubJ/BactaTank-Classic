@@ -6,7 +6,7 @@
   "name":"UIFrameEnd",
   "parent":{
     "name":"Frame",
-    "path":"folders/Vendors/UI/Frame.yy",
+    "path":"folders/Lib/UI/Frame.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

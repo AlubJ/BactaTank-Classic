@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BactaToRGBA32",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BactaToRGBA32",
+  "parent":{
+    "name":"Utilities",
+    "path":"folders/Lib/BactaTank/Utilities.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

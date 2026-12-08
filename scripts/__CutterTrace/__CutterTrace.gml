@@ -2,7 +2,7 @@
 
 function __CutterTrace()
 {
-    var _string = "Cutter: ";
+    var _string = "[Cutter] ";
     
     var _i = 0;
     repeat(argument_count)
@@ -11,7 +11,7 @@ function __CutterTrace()
         ++_i;
     }
     
-    show_debug_message(_string);
+    LaunchLog(_string);
     
     return _string;
 }

@@ -6,7 +6,7 @@
   "name":"UIModal",
   "parent":{
     "name":"Modal",
-    "path":"folders/Vendors/UI/Modal.yy",
+    "path":"folders/Lib/UI/Modal.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

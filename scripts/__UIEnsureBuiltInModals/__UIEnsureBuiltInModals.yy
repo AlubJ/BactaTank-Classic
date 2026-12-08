@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIEnsureBuiltInModals",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIEnsureBuiltInModals",
+  "parent":{
+    "name":"Modal",
+    "path":"folders/Lib/UI/(System)/Modal.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

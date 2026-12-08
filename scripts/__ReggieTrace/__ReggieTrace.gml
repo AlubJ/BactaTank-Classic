@@ -2,7 +2,7 @@
 
 function __ReggieTrace()
 {
-    var _string = "Reggie: ";
+    var _string = "[Reggie] ";
     
     var _i = 0;
     repeat(argument_count)
@@ -11,7 +11,7 @@ function __ReggieTrace()
         ++_i;
     }
     
-    show_debug_message(_string);
+    LaunchLog(_string);
     
     return _string;
 }

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIStyleVec",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIStyleVec",
+  "parent":{
+    "name":"Theme",
+    "path":"folders/Lib/UI/Theme.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

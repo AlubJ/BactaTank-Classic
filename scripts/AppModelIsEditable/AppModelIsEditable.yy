@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppModelIsEditable",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppModelIsEditable",
+  "parent":{
+    "name":"Editing",
+    "path":"folders/App/Editing.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

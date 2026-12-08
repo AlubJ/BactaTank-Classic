@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__UIWindowDeinit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__UIWindowDeinit",
+  "parent":{
+    "name":"Window",
+    "path":"folders/Lib/UI/(System)/Window.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

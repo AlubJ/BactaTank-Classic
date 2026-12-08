@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIDockSplit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIDockSplit",
+  "parent":{
+    "name":"Layout",
+    "path":"folders/Lib/UI/Layout.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

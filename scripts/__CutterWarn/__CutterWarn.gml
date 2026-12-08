@@ -4,7 +4,7 @@ function __CutterWarn(_string)
 {
     if (CUTTER_RUNNING_FROM_IDE)
     {
-        show_error($" \Cutter:\n{_string}\n ", true);
+        show_error($" \nCutter:\n{_string}\n ", true);
     }
     else
     {

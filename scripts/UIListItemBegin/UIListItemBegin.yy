@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"UIListItemBegin",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"UIListItemBegin",
+  "parent":{
+    "name":"List",
+    "path":"folders/Lib/UI/Widgets/List.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
