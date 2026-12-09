@@ -23,13 +23,23 @@ function __BactaTextureLoaderStepCompress()
         
         var _width = TextureToolsGetWidth(__tt);
         var _height = TextureToolsGetHeight(__tt);
+        var _size = BactaTextureImportSize(_width, _height, __options.cubemap);
         
-        if ((_width & (_width - 1)) != 0 || (_height & (_height - 1)) != 0)
+        if (_size == undefined)
         {
-            __BactaFail($"Textures must be a power of two in size {_width} x {_height}.");
+            __BactaFail($"Cubemaps must be a crossed image 4 faces wide and 3 faces high. {filename_name(__path)} is {_width} x {_height}.");
         }
         
-        var _dds = TextureToolsGetDDS(__tt, TEXTURE_TOOLS_AUTO, TEXTURE_TOOLS_MIPS_MAX, false);
+        if (_size[0] != _width || _size[1] != _height)
+        {
+            if (!TextureToolsResize(__tt, _size[0], _size[1], TEXTURE_TOOLS_FILTER_CUBIC))
+            {
+                __BactaFail($"Couldn't resize {filename_name(__path)} to {_size[0]} x {_size[1]}.");
+            }
+        }
+        
+        var _mips = __options.mipmaps ? TEXTURE_TOOLS_MIPS_MAX : TEXTURE_TOOLS_MIPS_NONE;
+        var _dds = TextureToolsGetDDS(__tt, __options.format, _mips, __options.cubemap);
         
         if (_dds == -1)
         {

@@ -3,6 +3,7 @@
 function BactaTexture() constructor
 {
     name = "";
+    importOptions = undefined;
     data = undefined;
     width = 0;
     height = 0;

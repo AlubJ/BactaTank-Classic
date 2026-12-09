@@ -91,7 +91,7 @@ function AppTextureInspector() : AppInspector("Texture") constructor
                 __edit.Apply("texture.set", [ __index ], { name: _name }, __SetValues);
             }
             
-            UIRowValue("Size", $"{_texture.width} x {_texture.height}");
+            UIRowValue("Size", $"{_texture.width}x{_texture.height}");
             UIRowValue("Format", (_texture.__gpu != undefined) ? string_upper(GXTextureGetFormat(_handle)) : "Unknown");
             UIRowValue("Mip levels", _texture.mipCount);
             UIRowValue("Cubemap", _texture.cubemap ? "True" : "False");

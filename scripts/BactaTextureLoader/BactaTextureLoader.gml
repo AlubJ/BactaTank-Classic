@@ -1,6 +1,7 @@
-function BactaTextureLoader(_path) : __BactaClassTask() constructor
+function BactaTextureLoader(_path, _options = undefined) : __BactaClassTask() constructor
 {
     __path = _path;
+    __options = _options ?? new BactaTextureImportOptions();
     __texture = undefined;
     __textureBuffer = undefined;
     __textureReturned = false;

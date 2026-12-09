@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AppTextureImportModal",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AppTextureImportModal",
+  "parent":{
+    "name":"Modals",
+    "path":"folders/App/UI/Modals.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

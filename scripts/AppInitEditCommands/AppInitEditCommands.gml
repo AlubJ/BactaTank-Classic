@@ -54,7 +54,7 @@ function AppInitEditCommands()
             return undefined;
         }
         
-        CmdrCommandRun($"{_type}.replace.file", [ _index, _path ]);
+        CmdrCommandRun($"{_type}.replace.file", [ _index, _path, true ]);
         
         return undefined;
     }, { enabled: function () { return AppModelIsEditable() && AppResourceHasAction(AppSelectionGetType(), "reload") && AppResourceGetPath(AppSelectionGetType(), AppSelectionGetIndex()) != ""; }, allowDuringTask: false });

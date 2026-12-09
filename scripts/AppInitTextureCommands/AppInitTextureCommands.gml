@@ -174,16 +174,19 @@ function AppInitTextureCommands()
         return undefined;
     }, _options);
     
-    CmdrCommandAdd("texture.replace.file", function (_index, _path = undefined)
+    CmdrCommandAdd("texture.replace.file", function (_index, _path = undefined, _reload = false)
     {
         _path ??= StashDialogOpen("Replace Texture", [ "dds", "png" ]);
         
         if (_path != "")
         {
+            var _old = BactaModelGet().GetTexture(_index);
+            var _options = (_reload && _old != undefined) ? _old.importOptions : undefined;
+            
             AppTextureLoad(_path, method({ index: _index }, function (_texture)
             {
                 CmdrCommandRun("texture.replace", [ index, _texture ]);
-            }));
+            }), _options);
         }
         
         return undefined;

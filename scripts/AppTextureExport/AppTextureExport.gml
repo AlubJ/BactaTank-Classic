@@ -34,10 +34,14 @@ function AppTextureExport(_jobs)
                 
                 buffer_save(_png, _job.path);
                 buffer_delete(_png);
+                
+                _job.texture.importOptions = new BactaTextureImportOptions().FromTexture(_job.texture);
             }
             else
             {
                 buffer_save(_job.texture.data, _job.path);
+                
+                _job.texture.importOptions = undefined;
             }
             
             _job.texture.path = _job.path;
