@@ -14,7 +14,25 @@ function AppNewModelModal() : UIModal() constructor
         var _count = array_length(_templates);
         var _create = undefined;
         
-        UIHeader("Create a new model from template", fa_center);
+        var _textWidth = ImGuiCalcTextWidth("Create a new model from template");
+        
+        UIAlignCenter(_textWidth);
+        ImGuiText("Create a new model from template");
+        ImGuiSameLine();
+        
+        UIAlignRight(44);
+        if (UIIconButton("open.templates.folder", "icon.folder", "Open templates folder"))
+        {
+            var _directory = string_replace_all(StashDirectoryGet("templates"), "/", "\\");
+            LaunchProcessStart("explorer", [ _directory ]);
+        }
+        
+        ImGuiSameLine(0, 4);
+        
+        if (UIIconButton("reload.templates.folder", "icon.reload", "Reload templates folder"))
+        {
+            AppTemplatesLoad();
+        }
         
         if (ImGuiBeginChild("Templates", 0, -32, ImGuiChildFlags.Border))
         {
@@ -78,7 +96,7 @@ function AppNewModelModal() : UIModal() constructor
         
         if (_create != undefined)
         {
-            CmdrCommandRun("file.new", [ _create ]);
+            AppModelLoad(_create, true, false);
         }
     }
 }

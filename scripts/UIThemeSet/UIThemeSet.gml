@@ -12,7 +12,7 @@ function UIThemeSet(_name)
     {
         if (!variable_struct_exists(__themes, _name))
         {
-            __UIWarn($"Theme `{_name}` does not exist or has not been loaded");
+            //__UIWarn($"Theme `{_name}` does not exist or has not been loaded");
             return;
         }
         

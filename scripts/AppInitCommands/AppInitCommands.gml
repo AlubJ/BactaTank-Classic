@@ -5,6 +5,7 @@ function AppInitCommands()
 {
     AppInitFileCommands();
     AppInitEditCommands();
+    AppInitToolCommands();
     AppInitWindowCommands();
     
     AppInitTextureCommands();

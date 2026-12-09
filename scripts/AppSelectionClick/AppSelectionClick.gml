@@ -6,10 +6,11 @@ function AppSelectionClick(_type, _index, _rightClick = false)
     
     var _multiple = (AppSelectionGetType() == _type && AppResourceHasAction(_type, "remove"));
     
-    if (!_rightClick)
-    {
-        AppInspectorFocus();
-    }
+    // i can't get this to work right
+    //if (!_rightClick)
+    //{
+    //    AppInspectorFocus();
+    //}
     
     with (_system)
     {

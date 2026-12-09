@@ -264,7 +264,10 @@ function AppMenuBar()
     
     if (ImGuiBeginMenu("Tools"))
     {
-        ImGuiMenuItem("Swizzle Texture");
+        if (ImGuiMenuItem("Swizzle Texture...", CutterBindGet("texture.swizzle")))
+        {
+            CmdrCommandRun("tools.swizzle");
+        }
         
         ImGuiEndMenu();
     }

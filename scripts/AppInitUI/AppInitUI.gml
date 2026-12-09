@@ -13,6 +13,7 @@ function AppInitUI()
     UIModalAdd("modal.exportModel", "Export Model", new AppExportModelModal(), 480, 0, true, true);
     UIModalAdd("modal.record", "Record Animation", new AppRecordModal(), 480, 0, true, true);
     UIModalAdd("modal.saveView", "Save View", new AppSaveViewModal(), 480, 0, true, true);
+    UIModalAdd("modal.swizzle", "Swizzle Texture", new AppSwizzleModal(), 480, 0, true, true);
     
     UIContextAdd("context.model");
     UIContextAddMenubar("context.model", AppMenuBar);

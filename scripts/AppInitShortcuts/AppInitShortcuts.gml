@@ -48,6 +48,9 @@ function AppInitShortcuts()
     CutterBindAdd("gameModel.new", "New Game Model", "", undefined);
     CutterBindAdd("layer.new", "New Layer", "", undefined);
     
+    // Tools
+    CutterBindAdd("tools.swizzle", "Swizzle Texture", "", undefined);
+    
     // Viewport
     CutterBindAdd("viewport.camera.reset", "Reset Camera", "Home", undefined);
     CutterBindAdd("viewport.scene.reset", "Reset Lighting", "Shift+Home", undefined);
