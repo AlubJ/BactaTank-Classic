@@ -51,7 +51,7 @@ function AppSaveViewModal() : UIModal() constructor
         {
             var _path = __file;
             
-            if (string_lower(StashFilenameExt(_path)) != ".png")
+            if (StashFilenameExt(_path) != ".png")
             {
                 _path += ".png";
             }

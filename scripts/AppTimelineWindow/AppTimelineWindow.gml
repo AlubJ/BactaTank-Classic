@@ -56,13 +56,12 @@ function AppTimelineWindow() : UIWindow("window.timeline", "Timeline") construct
         
         ImGuiSameLine(0, _recordSpacing);
         
+        ImGuiEndDisabled();
+        
         if (UIIconButton("record", "icon.record", "Record the animation" + AppBindTooltip("preview.record")))
         {
             CmdrCommandRun("preview.record");
         }
-        
-        ImGuiEndDisabled();
-        
         
         ImGuiSameLine(__startX + _width - _frameCounterWidth - _sampleRateWidth - 4);
         ImGuiSetNextItemWidth(_sampleRateWidth);

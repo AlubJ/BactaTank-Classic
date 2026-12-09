@@ -39,7 +39,7 @@ function AppPreviewMenuItems()
     
     ImGuiSeparator();
     
-    if (ImGuiMenuItem("Record...", CutterBindGet("preview.record"), undefined, _active))
+    if (ImGuiMenuItem("Record...", CutterBindGet("preview.record"), undefined, BactaModelIsOpen()))
     {
         CmdrCommandRun("preview.record");
     }

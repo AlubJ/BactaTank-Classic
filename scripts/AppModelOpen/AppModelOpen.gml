@@ -10,7 +10,7 @@ function AppModelOpen(_path, _template = false)
     
     var _open = method({ path: _path, template: _template }, function ()
     {
-        if (string_lower(StashFilenameExt(path)) == ".bmodel")
+        if (StashFilenameExt(path) == ".bmodel")
         {
             AppModelLoad(path, template);
         }

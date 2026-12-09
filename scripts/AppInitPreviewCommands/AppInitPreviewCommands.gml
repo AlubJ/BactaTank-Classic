@@ -67,13 +67,13 @@ function AppInitPreviewCommands()
     
     CmdrCommandAdd("preview.record", function ()
     {
-        if (AppPreviewGetActive() == undefined)
+        if (!BactaModelIsOpen())
         {
             return;
         }
         
         UIModalOpen("modal.record");
-    }, { allowDuringTask: false });;
+    }, { allowDuringTask: false });
     
     CmdrCommandAdd("preview.stop", function ()
     {

@@ -16,7 +16,7 @@ function AppTextureExport(_jobs)
         {
             var _job = jobs[cursor];
             
-            if (string_lower(StashFilenameExt(_job.path)) == ".png")
+            if (StashFilenameExt(_job.path) == ".png")
             {
                 var _tt = TextureToolsCreate();
                 var _png = (_tt != -1 && TextureToolsLoad(_tt, _job.texture.data)) ? TextureToolsGetPNG(_tt) : -1;

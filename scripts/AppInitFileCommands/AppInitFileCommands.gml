@@ -25,7 +25,7 @@ function AppInitFileCommands()
     {
         var _path = BactaModelGetPath();
         
-        if (string_lower(StashFilenameExt(_path)) == ".bmodel")
+        if (StashFilenameExt(_path) == ".bmodel")
         {
             AppModelSave(_path);
         }
@@ -46,7 +46,7 @@ function AppInitFileCommands()
             return;
         }
         
-        if (string_lower(StashFilenameExt(_path)) != ".bmodel")
+        if (StashFilenameExt(_path) != ".bmodel")
         {
             _path += ".bmodel";
         }

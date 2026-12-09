@@ -2,7 +2,7 @@
 
 function AppTextureImportFile(_path, _onLoaded, _match = undefined)
 {
-    if (string_lower(StashFilenameExt(_path)) == ".png")
+    if (StashFilenameExt(_path) == ".png")
     {
         UIModalOpen("modal.textureImport", [ _path, _onLoaded, _match ]);
     }

@@ -13,6 +13,7 @@ function CalicoRenderer(_camera) constructor
     
     __layersVisible = [  ];
     __lightDirection = undefined;
+    __time = undefined;
     __changed = true;
     
     __scene = new CalicoScene();
@@ -180,6 +181,12 @@ function CalicoRenderer(_camera) constructor
     static SetLightDirection = function(_direction)
     {
         __lightDirection = _direction;
+        __changed = true;
+    }
+    
+    static SetTime = function(_seconds)
+    {
+        __time = _seconds;
         __changed = true;
     }
     
@@ -404,7 +411,7 @@ function CalicoRenderer(_camera) constructor
             viewportSize: [ _width, _height ],
             view: _view,
             lightDirection: __lightDirection ?? __camera.GetForward(),
-            time: current_time / 1000,
+            time: __time ?? (current_time / 1000),
             scene: __scene.__GetUniforms(_view),
         };
         

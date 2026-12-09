@@ -2,11 +2,17 @@ function __UIHelpMenu()
 {
     if (ImGuiBeginMenu("Help"))
     {
-        ImGuiMenuItem("Documentation");
+        if (ImGuiMenuItem("Documentation"))
+        {
+            url_open("https://docs.alub.dev/BactaTank-Classic/2027.0/");
+        }
         
         ImGuiSeparator();
         
-        ImGuiMenuItem("Report a Bug");
+        if (ImGuiMenuItem("Report a Bug"))
+        {
+            url_open("https://github.com/AlubJ/BactaTank-Classic/issues");
+        }
         
         if (ImGuiMenuItem("About"))
         {
@@ -15,7 +21,10 @@ function __UIHelpMenu()
         
         ImGuiSeparator();
         
-        ImGuiMenuItem("Support Me");
+        if (ImGuiMenuItem("Support Me"))
+        {
+            url_open("https://ko-fi.com/Y8Y219SKRX");
+        }
         
         ImGuiEndMenu();
     }

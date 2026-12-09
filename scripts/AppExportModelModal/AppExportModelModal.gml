@@ -40,7 +40,7 @@ function AppExportModelModal() : UIModal() constructor
         {
             var _path = __exportFile;
             
-            if (string_lower(StashFilenameExt(_path)) != ".ghg")
+            if (StashFilenameExt(_path) != ".ghg")
             {
                 _path += ".ghg";
             }

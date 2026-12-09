@@ -2,10 +2,10 @@
 
 function AppAnimationExport(_settings)
 {
-    var _entry = AppPreviewGetActive();
+    var _entry = _settings.animated ? AppPreviewGetActive() : undefined;
     var _viewport = UIWindowGet("context.model", "window.viewport");
     
-    if (_entry == undefined)
+    if (_settings.animated && _entry == undefined)
     {
         return false;
     }
@@ -17,11 +17,14 @@ function AppAnimationExport(_settings)
     }
     
     var _step = APP_PREVIEW_GAME_FPS / _settings.fps;
-    var _count = floor((_settings.endFrame - _settings.startFrame) / _step) + 1;
+    var _count = _settings.animated ? (floor((_settings.endFrame - _settings.startFrame) / _step) + 1) : max(1, round(_settings.length * _settings.fps));
+    var _name = (_entry != undefined) ? _entry.name : "sequence";
     
     var _state = {
         settings: _settings,
         entry: _entry,
+        name: _name,
+        renderer: _viewport.GetRenderer(),
         model: BactaModelGet(),
         viewport: _viewport,
         step: _step,
@@ -80,8 +83,19 @@ function AppAnimationExport(_settings)
                 
                 CmdrTaskSetDescription($"Rendering frame {cursor + 1} of {count}");
                 
-                __AppPreviewShow(model, entry, _frame);
-                viewport.SyncPose();
+                if (settings.animated)
+                {
+                    var _frame = min(settings.startFrame + cursor * step, settings.endFrame);
+                    
+                    __AppPreviewShow(model, entry, _frame);
+                    viewport.SyncPose();
+                    renderer.SetTime(_frame / APP_PREVIEW_GAME_FPS);
+                }
+                else
+                {
+                    renderer.SetTime(cursor / settings.fps);
+                }
+                
                 view.Render(true);
                 
                 var _surface = view.GetSurface();
@@ -93,7 +107,7 @@ function AppAnimationExport(_settings)
                 else
                 {
                     var _number = string_replace_all(string_format(cursor, 4, 0), " ", "0");
-                    surface_save(_surface, $"{settings.path}{entry.name}_{_number}.png");
+                    surface_save(_surface, $"{settings.path}{name}_{_number}.png");
                 }
                 
                 cursor++;
@@ -117,7 +131,7 @@ function AppAnimationExport(_settings)
         });
     }
     
-    return CmdrTaskStart($"Recording {_entry.name}", _steps, {
+    return CmdrTaskStart($"Recording {_name}", _steps, {
         cancellable: true,
         onFinish: method(_state, function (_success, _error = "")
         {
@@ -131,6 +145,8 @@ function AppAnimationExport(_settings)
                 view.Destroy();
             }
             
+            renderer.SetTime(undefined);
+            
             if (settings.antiAliasing > 0)
             {
                 AppDisplayApply();
@@ -141,7 +157,7 @@ function AppAnimationExport(_settings)
             
             if (_error != "")
             {
-                UIError("Couldn't record animation", _error);
+                UIError("Couldn't record", _error);
             }
         }),
     });
