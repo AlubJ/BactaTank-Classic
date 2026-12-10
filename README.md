@@ -30,7 +30,6 @@ BactaTank Classic is a character creator and viewer for classic LEGO video games
 BactaTank Classic is only officially supported on Windows 10 and 11. Linux compatibility has not been officially tested, though BactaTank Classic may work through compatibility layers such as Wine or Proton.
 
 ## Compatible Games
-
 This table outlines which games are compatible with BactaTank Classic. Support includes the non-LEGO games of the time since they use similar formats.
 
 | Game                                        | Supported     |
@@ -44,40 +43,60 @@ This table outlines which games are compatible with BactaTank Classic. Support i
 | LEGO Indiana Jones: The Original Adventures | ✅            |
 | The Chronicles of Narnia: Prince Caspian    | ✅            |
 
-## Getting Started
-### Installation
-Installing BactaTank Classic is as simple as extracting the contents of the zip file to its own folder, and running the executable file.
+## Installation
+### Requirements
+- Windows 10 or 11.
+- A DirectX 11 compatible graphics card.
+- PC versions of the supported games. Console versions are not supported.
 
-> [!NOTE]
-> Windows Defender may attempt to block BactaTank Classic from running, you can just allow it to run. BactaTank Classic does not do anything malicious, and since it is now open source, you can look through the code and build it yourself.
+?> Linux isn't officially supported, but BactaTank Classic may run through Wine or Proton.
 
-### Game Extraction
-Tt Games archive the game files into a proprietary format that uses a proprietary compression scheme. To unpack these game files [QuickBMS](https://aluigi.altervista.org/quickbms.htm) is needed with the [Tt Games BMS script](https://aluigi.altervista.org/bms/ttgames.bms). Alternatively, you can use [Brickvault](https://github.com/connorh315/BrickVault) to extract the files.
+### Installing BactaTank Classic
+- Download the [latest release](https://github.com/AlubJ/BactaTank-Classic/releases/latest).
+- Extract the tool to its own folder.
+- Run `BactaTank Classic.exe`.
 
-To unpack the game files, run QuickBMS, select the BMS script, then select all of the `*.DAT` files using multiselect, then extract to a unique location. Once extracted copy original contents of the game (without the `*.DAT` files) to the extracted contents of the game. Using [Steamless](https://github.com/atom0s/Steamless) you can get the original games to run outside of needing Steam. More info about extracting the games can be found [on the PC Gaming Wiki](https://www.pcgamingwiki.com/wiki/Engine:Nu2#Extracting_game_files).
+### Windows SmartScreen
+Windows SmartScreen may warn you when you first run BactaTank Classic. This is because the application isn't signed and not because it's malicious. Click `More info`, then `Run anyway`.
 
-> [!NOTE]
-> Only the PC versions of the compatible games are supported by BactaTank Classic. It will not work on any other Tt Games LEGO Game or console version.
+Every release has a SHA-256 hash for the zip. To check your download, run `Get-FileHash "BactaTank-Classic.zip"` in PowerShell and compare the result with the hash on the release page.
 
-### Recommended Tools
-- [Paint.NET](https://getpaint.net/) - an image editor capable of exporting DirectDraw Surface (`*.dds`) textures. (Alternatives are [GIMP](https://www.gimp.org/) and Photoshop with the [nVidia Texture Tools plugin](https://developer.nvidia.com/texture-tools-exporter)).
-- [Blender](https://www.blender.org/) - a free and open-source 3D modelling application. Blender is required when editing meshes since BactaTank Classic has a bespoke plugin made for it. Version 4.0+ is required.
+### Versioning & Releases
+Versions are formatted as `vYYYY.Version.Patch`, for example `v2027.0.17`.
+- **YYYY** - the year the version was released.
+- **Version** - increases when features are added or removed.
+- **Patch** - increases for bug fixes.
 
-### Installing The Blender Add-on
-Installing the Blender Add-on is required if you want to edit meshes within a model. To install, in Blender go to `Edit >> Preferences >> Add-ons`, select the dropdown arrow button and select `Install local from disk`. Select `bactatank-blender-addon-v[version].zip`. After installing you can enable the plugin and the BactaTank Classic features will now be present. The version of the plugin you select should match the version of the tool you have.
+There are two kinds of release. Full releases are stable. Pre-releases are beta builds that may have bugs or break.
 
-### Useful Resources
-- [Tt Games Modding Discord Server](https://discord.gg/ttgames-lego-modding-539431629718945793)
+### Updating
+Extract the new version over the old folder. All of your preferences and templates will carry over to the new version.
 
-### Additional Notes
-> [!NOTE]
-> BactaTank Classic only supports editing `*_PC.GHG` files.
+## Preparing Your Game
+Tt Games pack their game files into `.DAT` archives, which need extracting before BactaTank Classic can open them.
+ 
+1. Extract the `.DAT` files with [BrickVault](https://github.com/connorh315/BrickVault), or [QuickBMS](https://aluigi.altervista.org/quickbms.htm) with the [Tt Games script](https://aluigi.altervista.org/bms/ttgames.bms).
+2. Copy the rest of the game's original files (everything except the `.DAT` files) into the extracted folder.
+3. For Steam versions, use [Steamless](https://github.com/atom0s/Steamless) so the game can run outside Steam.
 
-> [!NOTE]
-> The supported games will be referred to as their abbreviated forms (TFTG, TCS, LIJ1, LB1 and Narnia respectively).
+More detail is on the [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Engine:Nu2#Extracting_game_files).
 
-## Versioning
-This tool uses a combined date-semantic versioning system. Versions will always be formatted as `YYYY.Version.Patch`. The blender plugin version will always match the version of BactaTank Classic it targets. The year only indicates what year the tool released in, the version indicates that features have been added or removed and the patch is for bug fixes. A version could look like `2027.2.17`.
+## Recommended Tools
+BactaTank Classic itself is its own tool and does not rely on any other application, however, there are external tools you may want to use, and in some cases, have to use to create mods:
+- Image editor capable of exporting DDS (DirectDraw Surface) files:
+    - [Paint.NET](https://paint.net/) - Freeware.
+    - [GIMP](https://www.gimp.org/) - Free and open source.
+    - Photoshop with [NVIDIA Texture Tools for Photoshop](https://developer.nvidia.com/texture-tools-exporter) - Freeware. Photoshop is a paid application.
+- [Blender](https://www.blender.org/) - 3D modelling application. 4.0+ is required.
+    - [SKkeeper](https://github.com/smokejohn/SKkeeper) - Plugin for applying modifiers to objects with shape keys.
+
+## Blender Plugin Installation
+The Blender plugin is an addon for Blender which is required for any mesh or armature importing and exporting.
+- Download the [release](https://github.com/AlubJ/BactaTank-Classic-Blender-Plugin/releases) that matches your BactaTank Classic version.
+- In Blender, go to `Edit >> Preferences >> Get Extensions`, click the dropdown arrow in the top right and choose `Install from Disk...`. In versions before 4.2, use `Edit >> Preferences >> Add-ons >> Install...`.
+- Select the zip and enable the addon.
+
+?> The plugin's year and version should match BactaTank Classic. The patch will never add or change existing features so just use the latest patch.
 
 ## Reporting bugs
 If you encounter any bugs in BactaTank Classic, please submit a [bug report](https://github.com/AlubJ/BactaTank-Classic/issues). When submitting a bug report please paste any errors, screenshots and files used alongside a descriptive replication.
