@@ -22,8 +22,8 @@
 const config = {
 	name: 'BactaTank Classic',
 	description: 'Character creator and editor for early TtGames LEGO titles.',
-	latestVersion: '2027.0',
-	otherVersions: [`0.3.4`, '0.3.3', '0.3.2', '0.3.1', '0.3.0'],
+	latestVersion: '0.3.4',
+	otherVersions: ['2027.0', '0.3.3', '0.3.2', '0.3.1', '0.3.0'],
 	favicon: 'assets/favicon.ico',
 	themeColor: '#db4885',
 };
