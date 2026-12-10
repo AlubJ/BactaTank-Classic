@@ -28,9 +28,7 @@ Materials describe how a surface is drawn and which textures it uses. Like textu
 See [Materials](Materials).
 
 ## Meshes
-A mesh is a single piece of geometry and stores the data for it. It can optionally store shape keys which are used by face meshes
-
-A mesh never defines its material, instead, a game model entry defines a mesh and a material in a collection of meshes and materials.
+A mesh is a single piece of geometry and stores the data for it. It can optionally store shape keys which are used by face and hand meshes for posing them. A mesh never defines its material, instead, a game model entry defines a mesh and a material in a collection of meshes and materials.
 
 See [Meshes](Meshes).
 
