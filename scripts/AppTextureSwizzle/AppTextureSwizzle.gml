@@ -3,15 +3,24 @@
 function AppTextureSwizzle(_source, _destination, _from, _to)
 {
     static _channels = "RGBA";
+    
     var _order = "";
+    var _invert = "";
     
     var _i = 1;
     repeat (4)
     {
         var _char = string_char_at(_to, _i);
-        var _position = string_pos(_char, _from);
+        var _upper = string_upper(_char);
+        var _position = string_pos(_upper, _from);
         
-        _order += (_position > 0) ? string_char_at(_channels, _position) : _char;
+        _order += (_position > 0) ? string_char_at(_channels, _position) : _upper;
+        
+        if (_char != _upper)
+        {
+            _invert += string_char_at(_channels, _i);
+        }
+        
         _i++;
     }
     
@@ -20,6 +29,7 @@ function AppTextureSwizzle(_source, _destination, _from, _to)
         destination: _destination,
         description: $"{_from} - {_to}",
         order: _order,
+        invert: _invert,
         texture: -1,
         output: -1,
         error: "",
@@ -54,6 +64,12 @@ function AppTextureSwizzle(_source, _destination, _from, _to)
         if (!TextureToolsSwizzle(texture, order))
         {
             error = $"Couldn't swizzle {StashFilenameName(source)}.";
+            return false;
+        }
+        
+        if (invert != "" && !TextureToolsInvert(texture, invert))
+        {
+            error = $"Couldn't invert the channels of {StashFilenameName(source)}.";
             return false;
         }
         

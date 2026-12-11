@@ -3,7 +3,7 @@
 /// @ignore
 function __TextureToolsTrace()
 {
-    var _string = "[TextureTools] ";
+    var _string = "TextureTools: ";
     
     var _i = 0;
     repeat(argument_count)
@@ -12,7 +12,7 @@ function __TextureToolsTrace()
         ++_i;
     }
     
-    LaunchLog(_string);
+    show_debug_message(_string);
     
     return _string;
 }

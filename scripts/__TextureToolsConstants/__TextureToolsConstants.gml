@@ -1,6 +1,6 @@
 // Feather disable all
 
-#macro TEXTURE_TOOLS_VERSION "1.0.0"
+#macro TEXTURE_TOOLS_VERSION "1.1.0"
 #macro TEXTURE_TOOLS_DATE "2026-11-24"
 
 #macro TEXTURE_TOOLS_RUNNING_FROM_IDE (GM_build_type = "run")

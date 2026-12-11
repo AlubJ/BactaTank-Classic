@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"TextureToolsInvert",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"TextureToolsInvert",
+  "parent":{
+    "name":"TextureTools",
+    "path":"folders/Vendors/TextureTools.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -6,9 +6,9 @@ function AppSwizzleModal() : UIModal() constructor
     __mode = 0;
     
     static __modes = [
-        { name: "Swizzle / Unswizzle Normal Map",   from: "RGBA", to: "AGBR" },
-        { name: "Reverse",                          from: "RGBA", to: "ABGR" },
-        { name: "Remove Alpha",                     from: "RGBA", to: "RGB1" },
+        { name: "DX11 Normal Map to Tt Games",      from: "RGBA", to: "AgBR" },
+        { name: "OpenGL Normal Map to Tt Games",    from: "RGBA", to: "AGBR" },
+        { name: "DX11 Normal Map to OpenGL",        from: "RGBA", to: "RgBA" },
     ];
     
     static __modeItems = undefined;
