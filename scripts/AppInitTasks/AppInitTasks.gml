@@ -4,7 +4,10 @@ function AppInitTasks()
 {
     CmdrTaskSetStartHandler(function ()
     {
-        UIModalOpen("ui.task");
+        if (!UIModalIsOpen("ui.task"))
+        {
+            UIModalOpen("ui.task");
+        }
     });
     
     CmdrTaskSetEndHandler(function (_success)
