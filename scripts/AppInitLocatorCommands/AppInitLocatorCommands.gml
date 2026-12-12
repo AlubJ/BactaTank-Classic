@@ -93,7 +93,7 @@ function AppInitLocatorCommands()
         
         if (_path != "")
         {
-            _locator.Save(_index);
+            _locator.Save(_path);
             _locator.path = _path;
         }
         

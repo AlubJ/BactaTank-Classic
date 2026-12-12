@@ -41,7 +41,7 @@ function BactaLocator() constructor
             magic: BACTA_LOCATOR_MAGIC,
             version: BACTA_LOCATOR_VERSION,
             name: name,
-            boneName: (_bone != undefined) ? name : "",
+            boneName: (_bone != undefined) ? bone.name : "",
             fields: __BactaFieldsSerialize(self, _system.__nu20LocatorFields),
         };
     }

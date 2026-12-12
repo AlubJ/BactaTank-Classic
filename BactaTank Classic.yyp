@@ -738,7 +738,6 @@
     {"id":{"name":"AppListItems","path":"scripts/AppListItems/AppListItems.yy",},},
     {"id":{"name":"AppLocatorInspector","path":"scripts/AppLocatorInspector/AppLocatorInspector.yy",},},
     {"id":{"name":"AppLocatorLoad","path":"scripts/AppLocatorLoad/AppLocatorLoad.yy",},},
-    {"id":{"name":"AppLocatorsLoad","path":"scripts/AppLocatorsLoad/AppLocatorsLoad.yy",},},
     {"id":{"name":"AppMaterialInspector","path":"scripts/AppMaterialInspector/AppMaterialInspector.yy",},},
     {"id":{"name":"AppMaterialLoad","path":"scripts/AppMaterialLoad/AppMaterialLoad.yy",},},
     {"id":{"name":"AppMementoGroup","path":"scripts/AppMementoGroup/AppMementoGroup.yy",},},
