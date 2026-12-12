@@ -40,11 +40,12 @@ function AppNewModelModal() : UIModal() constructor
             {
                 ImGuiTextDisabled("No templates found.");
             }
-            else if (ImGuiBeginTable("Templates", 1, ImGuiTableFlags.ScrollY, 0, 0))
+            else if (ImGuiBeginTable("Templates", 2, ImGuiTableFlags.ScrollY, 0, 0))
             {
                 ImGuiTableSetupScrollFreeze(0, 1);
                 
-                ImGuiTableSetupColumn(" Template");
+                ImGuiTableSetupColumn(" Template", ImGuiTableColumnFlags.WidthStretch, 0.8);
+                ImGuiTableSetupColumn("Type", ImGuiTableColumnFlags.WidthStretch, 0.2);
                 ImGuiTableHeadersRow();
                 
                 var _i = 0;
@@ -62,6 +63,9 @@ function AppNewModelModal() : UIModal() constructor
                             _create = _templates[_i];
                         }
                     }
+                    
+                    ImGuiTableSetColumnIndex(1);
+                    ImGuiText(AppFileGetTypeName(_templates[_i]));
                     
                     _i++;
                 }
@@ -96,7 +100,14 @@ function AppNewModelModal() : UIModal() constructor
         
         if (_create != undefined)
         {
-            AppModelLoad(_create, true, false);
+            if (StashFilenameExt(_create) == ".ghg")
+            {
+                AppModelImport(_create, true);
+            }
+            else
+            {
+                AppModelLoad(_create, true, false);
+            }
         }
     }
 }

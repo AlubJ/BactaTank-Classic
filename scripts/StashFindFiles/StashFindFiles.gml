@@ -85,6 +85,8 @@ function __StashScanDirectory(_directory, _mask, _attributes, _files, _currentDe
             
             _file = file_find_next();
         }
+        
+        _i++;
     }
     
     file_find_close();
