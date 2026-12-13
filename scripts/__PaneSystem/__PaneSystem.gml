@@ -26,6 +26,8 @@ function __PaneSystem()
         __windowMinimizeCallback = undefined;
         __windowMaximizeCallback = undefined;
         
+        __cursor = undefined;
+        
         __PaneTrace($"Welcome to Pane by Alun Jones. This is v{PANE_VERSION} {PANE_DATE}");
         
         if (!__PaneInit(window_handle()))

@@ -10,6 +10,12 @@ function PaneSetCursor(_cursor)
     
     with (_system)
     {
+        if (_cursor == __cursor)
+        {
+            return;
+        }
+        
+        __cursor = _cursor;
         window_set_cursor(_cursor);
     }
 }

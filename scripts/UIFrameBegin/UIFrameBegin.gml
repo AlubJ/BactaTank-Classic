@@ -19,13 +19,16 @@ function UIFrameBegin()
         }
         
         __imGuiContext.SetRegion(0, 0, PaneGetWidth(), PaneGetHeight());
-        __imGuiContext.FrameStart(window_mouse_get_x(), window_mouse_get_y(), _cursor == undefined);
+        __imGuiContext.FrameStart(window_mouse_get_x(), window_mouse_get_y(), false);
         
         __UIDropBegin();
         
-        if (_cursor != undefined)
+        var _mouseX = window_mouse_get_x();
+        var _mouseY = window_mouse_get_y();
+        
+        if (_mouseX >= 0 && _mouseY >= 0 && _mouseX < window_get_width() && _mouseY < window_get_height())
         {
-            PaneSetCursor(_cursor);
+            PaneSetCursor(_cursor ?? __imGuiContext.GetCursor());
         }
         
         if (__pendingTheme != undefined)
