@@ -5,7 +5,7 @@ Game models are a collection of mesh and material pairings, used by layers. For 
 To add a new game model, use `Model >> New Game Model` or use the right-click context menu. To copy an existing game model, right-click it and choose `Duplicate Game Model`.
 
 ## Removing a Game Model
-To remove a game model, right-click the game model and use `Remove`. Layers that used the game model will have their placements removed and eshes that were attached to the game model will be orphaned.
+To remove a game model, right-click the game model and use `Remove`. Layers that used the game model will have their placements removed and meshes that were attached to the game model will be orphaned.
 
 ## Game Model Entries
 Each game model contains a list of entries, each pairing a mesh with a material. You can add, remove and reorder entries in the inspector, and several entries can use the same mesh.

@@ -54,7 +54,7 @@ Each vertex can only be influence by at most 3 bones and each mesh can only be i
 - cap each mesh to 3 bones influences and remove the bones with the weakest influence.
 - split the mesh up into sub-meshes when the total bone count exceeds 8 bones.
 
-?> A split mesh export into multiple files. Make sure you import all of these meshes and assign them into a game model.
+?> A split mesh will export into multiple files. Make sure you import all of these meshes and assign them into a game model.
 
 ### Shape Keys
 Shape keys are used to pose a characters face or hands. Whem importing into Blender, the plugin will import these as shape keys `Key X`. When exporting edited shape keys, be mindful that the export will write them in the order they appear in the list.
@@ -70,7 +70,7 @@ You can export a mesh from one model and import it into another. Skinned meshes 
 A mesh stores which bones it uses. Think of these as a bone palette. The mesh needs to know what bones it needs to grab data from. This is a really archaic form of optimization.
 
 ### Vertex Formats
-A meterial a mesh is drawn with decides which vertex data the game reads. You'll need to be mindful when selecting your materials and which vertex format they contain and whether they have all the data you need.
+The material a mesh is drawn with decides which vertex data the game reads. You'll need to be mindful when selecting your materials and which vertex format they contain and whether they have all the data you need.
 
 ## Limitations
 ### Vertex Count
