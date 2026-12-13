@@ -32,10 +32,7 @@ function AppInitLayerCommands()
             _i++;
         }
         
-        return AppMementoListMany(method(_model, _model.RemoveLayer), method(_model, _model.RestoreLayer), _indices, "model:layer:", AppSelectionNeighbour("layer"), function (_layer)
-        {
-            _layer.Destroy();
-        });
+        return AppMementoListMany(method(_model, _model.RemoveLayer), method(_model, _model.RestoreLayer), _indices, "model:layer:", AppSelectionNeighbour("layer"));
     }, _options);
     
     CmdrCommandAdd("layer.move", function (_from, _to)

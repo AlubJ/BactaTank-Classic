@@ -160,10 +160,7 @@ function AppInitLocatorCommands()
             _i++;
         }
         
-        return AppMementoListMany(method(_model, _model.RemoveLocator), method(_model, _model.RestoreLocator), _indices, "model:locator:", AppSelectionNeighbour("locator"), function (_locator)
-        {
-            _locator.Destroy();
-        });
+        return AppMementoListMany(method(_model, _model.RemoveLocator), method(_model, _model.RestoreLocator), _indices, "model:locator:", AppSelectionNeighbour("locator"));
     }, _options);
     
     CmdrCommandAdd("locator.move", function (_from, _to)

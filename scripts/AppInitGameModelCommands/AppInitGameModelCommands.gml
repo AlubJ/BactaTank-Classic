@@ -48,10 +48,7 @@ function AppInitGameModelCommands()
             _i++;
         }
         
-        return AppMementoListMany(method(_model, _model.RemoveGameModel), method(_model, _model.RestoreGameModel), _indices, "model:gameModel:", AppSelectionNeighbour("gameModel"), function (_gameModel)
-        {
-            _gameModel.Destroy();
-        });
+        return AppMementoListMany(method(_model, _model.RemoveGameModel), method(_model, _model.RestoreGameModel), _indices, "model:gameModel:", AppSelectionNeighbour("gameModel"));
     }, _options);
     
     CmdrCommandAdd("gameModel.move", function (_from, _to)
