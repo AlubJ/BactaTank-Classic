@@ -52,7 +52,10 @@ function PaneSet(_width, _height, _x = undefined, _y = undefined, _maximized = f
             window_set_min_height(_minHeight);
         }
         
-        window_set_showborder(_border);
+        if (window_get_showborder() != _border)
+        {
+            window_set_showborder(_border);
+        }
         
         if (_maximized && !PaneGetMaximized())
         {
