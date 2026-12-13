@@ -49,7 +49,8 @@ This table outlines which games are compatible with BactaTank Classic. Support i
 - A DirectX 11 compatible graphics card.
 - PC versions of the supported games. Console versions are not supported.
 
-?> Linux isn't officially supported, but BactaTank Classic may run through Wine or Proton.
+> [!NOTE]
+> Linux isn't officially supported, but BactaTank Classic may run through Wine or Proton.
 
 ### Installing BactaTank Classic
 - Download the [latest release](https://github.com/AlubJ/BactaTank-Classic/releases/latest).
@@ -96,7 +97,8 @@ The Blender plugin is an addon for Blender which is required for any mesh or arm
 - In Blender, go to `Edit >> Preferences >> Get Extensions`, click the dropdown arrow in the top right and choose `Install from Disk...`. In versions before 4.2, use `Edit >> Preferences >> Add-ons >> Install...`.
 - Select the zip and enable the addon.
 
-?> The plugin's year and version should match BactaTank Classic. The patch will never add or change existing features so just use the latest patch.
+> [!NOTE]
+> The plugin's year and version should match BactaTank Classic. The patch will never add or change existing features so just use the latest patch.
 
 ## Reporting bugs
 If you encounter any bugs in BactaTank Classic, please submit a [bug report](https://github.com/AlubJ/BactaTank-Classic/issues). When submitting a bug report please paste any errors, screenshots and files used alongside a descriptive replication.
