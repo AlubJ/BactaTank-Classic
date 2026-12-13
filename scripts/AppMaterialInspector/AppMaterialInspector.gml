@@ -35,7 +35,7 @@ function AppMaterialInspector() : AppInspector("Material") constructor
     static __addressNames = [ "Wrap", "Clamp", "Mirror", "Border" ];
     static __addressValues = [ 0, 1, 2, 3 ];
     
-    static __zmodeNames = [ "Normal", "No Shadow", "2", "No Shadow" ];
+    static __zmodeNames = [ "Test and Write", "Test Only", "Write Only", "Off" ];
     static __zmodeValues = [ 0, 1, 2, 3 ];
     
     static __surfaceItems = [
@@ -455,6 +455,7 @@ function AppMaterialInspector() : AppInspector("Material") constructor
         
         var _blend = __FieldEnum("Blend Mode", "renderState", "BLEND", __blendModeNames, __blendModeValues);
         __FieldEnum("Culling", "renderState", "CULL", __cullNames, __cullValues);
+        __FieldEnum("Depth Mode", "renderState", "ZMODE", __zmodeNames, __zmodeValues);
         
         var _test = _layout.Get(__material.renderState, "ALPHA_TEST");
         var _current = (_test <= 1) ? 0 : ((_test == 5) ? 1 : 2);
@@ -472,7 +473,6 @@ function AppMaterialInspector() : AppInspector("Material") constructor
         if (__BeginAdvanced())
         {
             __Flag("Write Alpha", "ALPHA_WRITE", "renderState");
-            __FieldEnum("Depth Mode", "renderState", "ZMODE", __zmodeNames, __zmodeValues);
             __Flag("Force Cut-out", "ALPHA_CUTOUT", "vertexFormat");
             __Raw("Render State", "renderState", _layout);
             

@@ -470,8 +470,10 @@ function CalicoRenderer(_camera) constructor
             
             if (_visible)
             {
+                // The game draws by sort priority first, then by material index, and finally by the order that they're queued by the renderer.
+                // BactaTank will probably never match the exact draw priority.
                 var _material = __GetEntryMaterial(_entry);
-                array_push(_draws, { entry: _entry, material: _material, key: _material.GetSortPriority() * 100000 + _entry.index });
+                array_push(_draws, { entry: _entry, material: _material, priority: max(_material.GetSortPriority(), 1) - 1 });
             }
             
             _i++;
@@ -482,7 +484,17 @@ function CalicoRenderer(_camera) constructor
         
         array_sort(_draws, function (_a, _b)
         {
-            return _a.key - _b.key;
+            if (_a.priority != _b.priority)
+            {
+                return (_a.priority < _b.priority) ? -1 : 1;
+            }
+            
+            if (_a.entry.material != _b.entry.material)
+            {
+                return (_a.entry.material < _b.entry.material) ? -1 : 1;
+            }
+            
+            return (_a.entry.index < _b.entry.index) ? -1 : 1;
         });
         
         _i = 0;

@@ -7,7 +7,8 @@ function __CalicoMaterialRenderState(_material)
     
     var _blend = _layout.Get(_material.renderState, "BLEND");
     var _cull = _layout.Get(_material.renderState, "CULL");
-    var _key = string((_blend << 2) | _cull);
+    var _zmode = _layout.Get(_material.renderState, "ZMODE");
+    var _key = string((_blend << 4) | (_cull << 2) | _zmode);
     
     var _state = _system.__materialStates[$ _key];
     
@@ -46,7 +47,10 @@ function __CalicoMaterialRenderState(_material)
         }
     }
     
-    //_description.depthWrite = true;
+    // ZMODE
+    _description.depthTest = ((_zmode & 2) == 0);
+    _description.depthWrite = ((_zmode & 1) == 0);
+    _description.depthFunc = GX_COMPARISON_LESS_EQUAL;
     
     switch (_cull)
     {
