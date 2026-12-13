@@ -11,7 +11,7 @@ function __BactaNU20ToModelMeshCheck(_model)
     repeat (_count)
     {
         var _source = __data.meshes[_i];
-        _empty[_i] = (_source.vertexBuffer == undefined || _source.geometry.vertexCount <= 0);
+        _empty[_i] = (_source.vertexBuffer == undefined || _source.geometry.vertexCount <= 0 || array_length(_source.indices) < 3);
         _i++;
     }
     
@@ -46,7 +46,7 @@ function __BactaNU20ToModelMeshCheck(_model)
     {
         if (_empty[_i])
         {
-            __BactaAlert($"Mesh {_i} has no vertices (it's probably dereferenced) and been removed along with the {_uses[_i]} game model entries that used it.");
+            __BactaAlert($"Mesh {_i} has no vertices or triangles (it's probably dereferenced) and been removed along with the {_uses[_i]} game model entries that used it.");
             _removed++;
         }
         
