@@ -18,6 +18,11 @@ Tt Games use the DDS (DirectDraw Surface) format, which stores textures compress
 ### Mipmaps
 Mipmaps are smaller copies of a texture, each one is half the size of the last. The game uses the smaller textures when the model is far away, which keeps textures from shimmering and saves memory. Textures should have their width and height as powers of two (for example 64, 128, 256 or 512) so the mipmaps can be made cleanly.
 
+### Cubemaps
+Cubemaps are textures mapped onto the six faces of a cube, when editing cubemaps in programs like Paint.NET and viewing them on image searches, etc, they'll usually be laid out in a cross pattern. However, in the DDS file, cubemaps are treated as six separate textures for each face.
+
+Tt Games stores a cubemap as one texture with all six faces, followed by five padding slots that only exist to take up those texture indices. Previous versions of BactaTank Classic had the texture indices match those in the file, where any textures that come after a cubemap jumped up by five texture slots. In v2027.0 onwards, the cubemap texture padding slots are flattened and treated as one texture, and on export, will create the blank padding texture slots for each face.
+
 See [Textures](Textures).
 
 ## Materials
