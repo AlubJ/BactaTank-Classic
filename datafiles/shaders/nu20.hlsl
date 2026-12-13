@@ -75,6 +75,7 @@ cbuffer Material : register(b2)
     float4 specular2Color;
     float4 alpha;           // x alpha test, y reference 0-1, z blended
     float4 envmapParams;    // x lighting factor, y strength, z alpha HDR
+    float4 materialColor;
     float4 layerDiffuse0;
     float4 layerDiffuse1;
     float4 layerDiffuse2;
@@ -413,7 +414,11 @@ float4 MultiLayerBlendingStage(Fragment _f, float4 _layer0Color, int _lighting)
     if (layerTextured.x == 0.0)
     {
         // LAYER0_DIFFUSEENABLE
-        _surface = (_lighting == DISABLE) ? _base : layerDiffuse0 * _base;
+        // lij1+ uses the layer blend color for an untextured material, tcs uses the material color.
+        // since we're basing this off of the version of the NU20, this will sometimes be inaccurate
+        // but whatevs.
+        float4 _diffuse = float4(materialColor.rgb, layerDiffuse0.a);
+        _surface = (_lighting == DISABLE) ? _base : _diffuse * _base;
         _surface.a *= layerOpacities.x;
     }
     else

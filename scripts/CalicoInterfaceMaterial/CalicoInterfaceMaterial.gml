@@ -102,6 +102,7 @@ function CalicoInterfaceMaterial() : CalicoInterface() constructor
                 "layerAlpha", _stages.layerAlpha,
                 "options", _stages.options,
                 "alpha", _stages.alpha,
+                "materialColor", [ _material.colorR, _material.colorG, _material.colorB, 1 ],
                 "layerDiffuse0", BactaFromRGBA32(_material.layer0Color),
                 "layerDiffuse1", BactaFromRGBA32(_material.layer1Color),
                 "layerDiffuse2", BactaFromRGBA32(_material.layer2Color),
