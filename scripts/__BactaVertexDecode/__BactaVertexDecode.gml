@@ -50,7 +50,8 @@ function __BactaVertexDecode(_buffer, _vertexCount, _layout)
                 var _c = 0;
                 repeat (_part[1])
                 {
-                    _array[@ _base + _c] = __BactaVertexRead(_buffer, _element.codec);
+                    var _index = (_element.order != undefined) ? _element.order[_c] : _c;
+                    _array[@ _base + _index] = __BactaVertexRead(_buffer, _element.codec);
                     _c++;
                 }
                 

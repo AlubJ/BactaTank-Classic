@@ -30,14 +30,16 @@ function BactaVertexFormatGetLayout(_descriptor, _hasTexture)
         _i++;
     }
     
+    static _bgra = [ 2, 1, 0, 3 ];
+    
     if ((_descriptor & 0x100) != 0)
     {
-        _offset = __BactaVertexElementAdd(_elements, _offset, "unorm8", [["color0", 4]], "COLOR", 0);
+        _offset = __BactaVertexElementAdd(_elements, _offset, "unorm8", [["color0", 4]], "COLOR", 0, _bgra);
     }
     
     if ((_descriptor & 0x600) != 0)
     {
-        _offset = __BactaVertexElementAdd(_elements, _offset, "unorm8", [["color1", 4]], "COLOR", 1);
+        _offset = __BactaVertexElementAdd(_elements, _offset, "unorm8", [["color1", 4]], "COLOR", 1, _bgra);
     }
     
     var _mode = (_descriptor >> 11) & 7;

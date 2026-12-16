@@ -1,6 +1,6 @@
 // Feather disable all
 
-function __BactaVertexElementAdd(_elements, _offset, _codec, _parts, _semantic, _semanticIndex)
+function __BactaVertexElementAdd(_elements, _offset, _codec, _parts, _semantic, _semanticIndex, _order = undefined)
 {
     var _components = 0;
     
@@ -19,7 +19,8 @@ function __BactaVertexElementAdd(_elements, _offset, _codec, _parts, _semantic, 
         components: _components,
         parts: _parts,
         semantic: _semantic,
-        semanticIndex: _semanticIndex
+        semanticIndex: _semanticIndex,
+        order: _order,
     });
     
     return _offset + _size * _components;

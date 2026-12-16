@@ -26,7 +26,8 @@ function __BactaVertexEncode(_vertices, _vertexCount, _layout)
                 var _c = 0;
                 repeat (_part[1])
                 {
-                    var _value = (_array != undefined) ? _array[_base + _c] : _attribute.defaults[_c];
+                    var _index = (_element.order != undefined) ? _element.order[_c] : _c;
+                    var _value = (_array != undefined) ? _array[_base + _index] : _attribute.defaults[_index];
                     __BactaVertexWrite(_buffer, _element.codec, _value);
                     _c++;
                 }
