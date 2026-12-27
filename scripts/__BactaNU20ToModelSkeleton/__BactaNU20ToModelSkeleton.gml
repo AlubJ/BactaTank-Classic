@@ -51,7 +51,7 @@ function __BactaNU20ToModelSkeleton(_model)
     {
         if (!_used[_i])
         {
-            __BactaAlert($"Locator {_i} isn't in the locator map, it's beed apended to the end.");
+            __BactaAlert($"Locator {_i} isn't in the locator map, it's been appended to the end.");
             array_push(_order, _i);
         }
         
