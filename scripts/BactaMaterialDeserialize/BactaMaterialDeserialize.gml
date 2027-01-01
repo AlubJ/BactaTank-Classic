@@ -23,6 +23,16 @@ function BactaMaterialDeserialize(_data)
         __BactaFail("The material has no fields.");
     }
     
+    if (_version < 2 && is_numeric(_fields[$ "renderPath"]))
+    {
+        var _packed = _fields.renderPath;
+        _fields = variable_clone(_fields);
+        _fields.unk98 = _packed & 0xFF;
+        _fields.renderPath = (_packed >> 8) & 0xFF;
+        _fields.materialSlot = (_packed >> 16) & 0xFF;
+        _fields.unk9b = (_packed >> 24) & 0xFF;
+    }
+    
     var _material = new BactaMaterial();
     var _table = _system.__nu20MaterialFields;
     

@@ -654,6 +654,7 @@ function AppMaterialInspector() : AppInspector("Material") constructor
         __Raw("Render State", "renderState", __bits.renderState);
         __Raw("Flags", "flags", __bits.flags);
         __Raw("Render Path", "renderPath");
+        __Raw("Material Remap Index", "materialRemap");
     }
     
     static __CategoryUsers = function ()

@@ -27,7 +27,10 @@ function __BactaNU20MaterialFields()
         { name: "lightmapOffset1", offset: 0x084, type: buffer_f32, "default": 0 },
         { name: "lightmapOffset2", offset: 0x088, type: buffer_f32, "default": 0 },
         { name: "lightmapOffset3", offset: 0x08C, type: buffer_f32, "default": 0 },
-        { name: "renderPath", offset: 0x098, type: buffer_u32, "default": 0x00009D00 },
+        { name: "unk98", offset: 0x098, type: buffer_u8, "default": 0 },
+        { name: "renderPath", offset: 0x099, type: buffer_u8, "default": 0x9D },
+        { name: "materialRemap", offset: 0x09A, type: buffer_u8, "default": 0 },     // material remap
+        { name: "unk9b", offset: 0x09B, type: buffer_u8, "default": 0 },
         { name: "unk9c", offset: 0x09C, type: buffer_u32, "default": 0xFF000000 },
         { name: "unkA0", offset: 0x0A0, type: buffer_u32, "default": 0 },
         { name: "unkB0", offset: 0x0B0, type: buffer_u32, "default": 1 },
